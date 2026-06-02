@@ -1,0 +1,1939 @@
+<!doctype html>
+<html lang="es-EC">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Propuesta UTLVTE · Estudio de Pertinencia + 10 Nuevas Carreras — JXBS</title>
+<meta name="description" content="Estudio de pertinencia de la oferta académica de grado de la UTLVTE de Esmeraldas y fundamento de 10 nuevas carreras, con data nacional de mercado laboral, validez estadística declarada y diseño curricular conforme al CES." />
+<link rel="preconnect" href="https://rsms.me/" />
+<link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --ink-900: #0a0a0a;
+  --ink-800: #1a1a1a;
+  --ink-700: #2a2a2a;
+  --ink-600: #4a4a4a;
+  --ink-500: #6a6a6a;
+  --ink-400: #909090;
+  --ink-300: #b8b8b8;
+  --ink-200: #d8d8d8;
+  --ink-100: #ececec;
+  --bg: #fdfcfa;
+  --bg-muted: #f6f4ef;
+  --bg-card: #ffffff;
+  --border: #e8e4dd;
+  --border-strong: #d4cec3;
+  --brand: #ef4444;
+  --brand-ink: #b91c1c;
+  --brand-soft: #fdeeee;
+  --brand-line: #f9c5c5;
+  --ok: #047857;
+  --ok-soft: #ecfdf5;
+  --warn: #b45309;
+  --warn-soft: #fef7e6;
+  --gray-soft: #f1eee8;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --w-text: 720px;
+  --w-wide: 1120px;
+  --w-ultra: 1280px;
+}
+@supports (font-variation-settings: normal) {
+  :root { --font-sans: 'Inter var', system-ui, sans-serif; }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink-800);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "ss01", "cv11";
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.025;
+  z-index: 100;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.7 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ============ Typography ============ */
+h1, h2, h3, h4 { margin: 0; font-weight: 500; letter-spacing: -0.018em; color: var(--ink-900); }
+h1 { font-family: var(--font-serif); font-weight: 400; font-size: clamp(2.4rem, 5.4vw, 4.2rem); line-height: 1.05; letter-spacing: -0.028em; }
+h2 { font-family: var(--font-serif); font-weight: 400; font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.18; letter-spacing: -0.022em; }
+h3 { font-size: 1.15rem; font-weight: 600; line-height: 1.35; letter-spacing: -0.012em; }
+h4 { font-size: 0.95rem; font-weight: 600; line-height: 1.4; }
+p { margin: 0 0 1.1em 0; }
+em { font-style: italic; }
+strong { font-weight: 600; color: var(--ink-900); }
+a { color: var(--ink-900); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--brand-line); text-decoration-thickness: 1.5px; }
+a:hover { text-decoration-color: var(--brand); }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--brand);
+}
+.brand-mark { color: var(--brand); font-weight: 600; }
+
+.mono { font-family: var(--font-mono); font-size: 0.9em; letter-spacing: -0.01em; }
+.serif { font-family: var(--font-serif); }
+.justify p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+
+/* ============ Layout ============ */
+.shell { max-width: var(--w-ultra); margin: 0 auto; padding: 0 32px; }
+.text { max-width: var(--w-text); margin: 0 auto; }
+.wide { max-width: var(--w-wide); margin: 0 auto; }
+section { padding: 104px 0; border-top: 1px solid var(--border); position: relative; scroll-margin-top: 80px; }
+section:first-of-type { border-top: none; }
+.section-head { display: grid; grid-template-columns: 220px 1fr; gap: 64px; align-items: baseline; margin-bottom: 64px; }
+.section-head .num { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.16em; color: var(--ink-400); text-transform: uppercase; padding-top: 8px; border-top: 1px solid var(--ink-200); }
+.section-head .title { max-width: 760px; }
+.section-head h2 { margin-bottom: 22px; }
+.section-head .lede { font-size: 1.08rem; color: var(--ink-600); line-height: 1.6; max-width: 640px; }
+@media (max-width: 960px) {
+  .section-head { grid-template-columns: 1fr; gap: 18px; }
+  .section-head .num { border: none; padding-top: 0; }
+  section { padding: 80px 0; }
+  .shell { padding: 0 22px; }
+}
+
+/* ============ Top nav ============ */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(253, 252, 250, 0.88);
+  backdrop-filter: saturate(140%) blur(14px);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-inner {
+  max-width: var(--w-ultra);
+  margin: 0 auto;
+  padding: 14px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-900);
+  text-decoration: none;
+}
+.brand .dot { width: 8px; height: 8px; border-radius: 999px; background: var(--brand); display: inline-block; }
+.nav-links { display: flex; gap: 28px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-500); }
+.nav-links a { color: var(--ink-500); text-decoration: none; }
+.nav-links a:hover { color: var(--ink-900); }
+.nav-cta { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brand); text-decoration: none; padding: 8px 14px; border: 1px solid var(--brand-line); border-radius: 999px; background: var(--brand-soft); }
+.nav-cta:hover { background: var(--brand); color: white; border-color: var(--brand); }
+@media (max-width: 880px) { .nav-links { display: none; } .nav-inner { padding: 12px 22px; } }
+
+/* ============ Sticky left rail TOC ============ */
+.sidenav {
+  position: fixed;
+  top: 50%;
+  left: 28px;
+  transform: translateY(-50%);
+  z-index: 40;
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  padding: 22px 0;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.sidenav a {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 7px 0;
+  color: var(--ink-400);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.sidenav a .nn { font-weight: 500; color: var(--ink-300); }
+.sidenav a:hover { color: var(--ink-900); }
+.sidenav a:hover .nn { color: var(--brand); }
+.sidenav a.active { color: var(--ink-900); }
+.sidenav a.active .nn { color: var(--brand); font-weight: 600; }
+.sidenav a.active::before {
+  content: "";
+  position: absolute;
+  left: -14px;
+  width: 2px;
+  height: 16px;
+  background: var(--brand);
+  margin-top: 8px;
+}
+@media (min-width: 1400px) { .sidenav { display: flex; } }
+
+/* ============ Hero ============ */
+.hero { padding: 104px 0 72px; position: relative; overflow: hidden; }
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 80px; right: -160px;
+  width: 480px; height: 480px;
+  background: radial-gradient(circle, rgba(239, 68, 68, 0.06), transparent 70%);
+  pointer-events: none;
+  border-radius: 50%;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 80px;
+  align-items: end;
+}
+.hero-meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 24px;
+  row-gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-600);
+  letter-spacing: -0.01em;
+  margin-bottom: 32px;
+}
+.hero-meta dt { color: var(--ink-400); text-transform: uppercase; letter-spacing: 0.14em; font-size: 10.5px; padding-top: 3px; }
+.hero-meta dd { margin: 0; color: var(--ink-900); }
+.hero h1 em { color: var(--brand); font-style: normal; font-weight: 500; }
+.hero-subtitle {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  line-height: 1.42;
+  color: var(--ink-600);
+  font-weight: 400;
+  margin: 28px 0 0;
+  max-width: 620px;
+}
+.hero-side { padding-bottom: 8px; }
+.hero-side-block + .hero-side-block { margin-top: 24px; }
+.hero-side-label { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-400); margin-bottom: 6px; }
+.hero-side-value { font-family: var(--font-serif); font-size: 1.05rem; color: var(--ink-900); line-height: 1.4; }
+@media (max-width: 960px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  .hero-side { padding-bottom: 0; }
+}
+
+/* ============ KPI Grid ============ */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 64px;
+}
+.kpi {
+  padding: 28px 24px;
+  border-right: 1px solid var(--border);
+  position: relative;
+  background: var(--bg-card);
+}
+.kpi:last-child { border-right: none; }
+.kpi-label { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-500); margin-bottom: 14px; }
+.kpi-value { font-family: var(--font-serif); font-size: 2.4rem; line-height: 1; color: var(--ink-900); letter-spacing: -0.02em; font-feature-settings: "lnum"; }
+.kpi-value .plus { color: var(--brand); font-weight: 500; margin-right: 1px; }
+.kpi-sub { font-size: 12.5px; color: var(--ink-500); margin-top: 10px; line-height: 1.45; }
+@media (max-width: 960px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } .kpi { border-bottom: 1px solid var(--border); } .kpi:nth-child(1), .kpi:nth-child(3) { border-right: 1px solid var(--border); } .kpi:nth-child(2), .kpi:nth-child(4) { border-right: none; } .kpi:nth-child(3), .kpi:nth-child(4) { border-bottom: none; } }
+
+/* ============ Pull Quote ============ */
+.pull-quote {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.32;
+  color: var(--ink-800);
+  letter-spacing: -0.012em;
+  padding: 8px 0 8px 28px;
+  border-left: 2px solid var(--brand);
+  max-width: 760px;
+  margin: 0 auto;
+}
+.pull-quote .attr {
+  display: block;
+  margin-top: 22px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--ink-500);
+}
+.pull-quote .attr::before { content: "— "; }
+
+/* ============ Lists / Bullets ============ */
+ul.clean { list-style: none; padding: 0; margin: 0 0 24px 0; }
+ul.clean li { padding: 14px 0; border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 16px 1fr; gap: 16px; align-items: start; }
+ul.clean li::before { content: ""; width: 6px; height: 6px; background: var(--brand); border-radius: 999px; margin-top: 9px; }
+ul.clean li:last-child { border-bottom: none; }
+ul.dash { list-style: none; padding: 0; margin: 0 0 24px 0; }
+ul.dash li { padding: 6px 0 6px 20px; position: relative; }
+ul.dash li::before { content: "—"; position: absolute; left: 0; color: var(--brand); }
+
+/* ============ Tables ============ */
+.tbl-wrap { overflow-x: auto; margin: 24px 0; }
+table.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-feature-settings: "tnum", "ss01";
+}
+table.tbl thead th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--ink-500);
+  padding: 14px 14px;
+  border-bottom: 1px solid var(--ink-200);
+  font-weight: 500;
+}
+table.tbl tbody td {
+  padding: 14px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.45;
+}
+table.tbl tbody tr:last-child td { border-bottom: none; }
+table.tbl tbody tr:hover td { background: var(--bg-muted); }
+table.tbl td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; letter-spacing: 0.04em; }
+.pill.ok { background: var(--ok-soft); color: var(--ok); }
+.pill.warn { background: var(--warn-soft); color: var(--warn); }
+.pill.gray { background: var(--gray-soft); color: var(--ink-600); }
+
+/* ============ Charts ============ */
+.chart-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 32px;
+  margin: 32px 0;
+}
+.chart-head { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; margin-bottom: 28px; flex-wrap: wrap; }
+.chart-head h4 { font-family: var(--font-serif); font-weight: 400; font-size: 1.1rem; color: var(--ink-900); }
+.chart-head .legend { display: flex; gap: 16px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-500); }
+.chart-head .legend span { display: inline-flex; align-items: center; gap: 6px; }
+.chart-head .legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+/* Bar chart 21 carreras */
+.bars { display: flex; flex-direction: column; gap: 8px; }
+.bar-row { display: grid; grid-template-columns: 220px 1fr 50px; gap: 14px; align-items: center; font-size: 13px; }
+.bar-row .lbl { color: var(--ink-700); line-height: 1.2; font-size: 12.5px; }
+.bar-row .track { background: var(--bg-muted); height: 22px; border-radius: 2px; position: relative; overflow: hidden; border: 1px solid var(--border); }
+.bar-row .fill { position: absolute; top: 0; left: 0; height: 100%; border-radius: 1px; transition: width 0.6s ease; }
+.bar-row .fill.r { background: linear-gradient(90deg, #ef4444, #b91c1c); }
+.bar-row .fill.m { background: linear-gradient(90deg, #f59e0b, #b45309); }
+.bar-row .fill.i { background: linear-gradient(90deg, #94a3b8, #64748b); }
+.bar-row .val { font-family: var(--font-mono); font-size: 12px; text-align: right; color: var(--ink-700); font-variant-numeric: tabular-nums; }
+.facu-head { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-500); padding: 12px 0 4px; }
+@media (max-width: 760px) { .bar-row { grid-template-columns: 130px 1fr 38px; gap: 8px; } .bar-row .lbl { font-size: 11.5px; } }
+
+/* Donut */
+.donut-wrap { display: grid; grid-template-columns: 240px 1fr; gap: 40px; align-items: center; }
+@media (max-width: 700px) { .donut-wrap { grid-template-columns: 1fr; justify-items: center; } }
+.donut-legend { display: flex; flex-direction: column; gap: 14px; }
+.donut-legend .row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.donut-legend .row:last-child { border-bottom: none; }
+.donut-legend i { width: 14px; height: 14px; border-radius: 3px; flex-shrink: 0; }
+.donut-legend .ttl { font-weight: 500; color: var(--ink-900); }
+.donut-legend .desc { font-size: 12px; color: var(--ink-500); margin-top: 2px; }
+.donut-legend .num { font-family: var(--font-mono); font-size: 14px; font-weight: 600; color: var(--ink-900); margin-left: auto; }
+
+/* Tier cards */
+.tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 40px 0; }
+.tier-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 32px 28px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.tier-card.featured {
+  background: linear-gradient(180deg, #fff, var(--brand-soft));
+  border-color: var(--brand-line);
+  box-shadow: 0 1px 0 var(--brand-line), 0 12px 32px -16px rgba(239, 68, 68, 0.18);
+}
+.tier-card.featured::before {
+  content: "Recomendado";
+  position: absolute;
+  top: -10px;
+  left: 28px;
+  background: var(--brand);
+  color: white;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 2px;
+  font-weight: 500;
+}
+.tier-name { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-500); margin-bottom: 10px; }
+.tier-price { font-family: var(--font-serif); font-size: 2.6rem; line-height: 1; color: var(--ink-900); letter-spacing: -0.02em; }
+.tier-price .cur { font-family: var(--font-mono); font-size: 11px; vertical-align: top; color: var(--ink-500); margin-right: 4px; letter-spacing: 0.06em; }
+.tier-plazo { font-size: 13px; color: var(--ink-500); margin-top: 6px; font-family: var(--font-mono); }
+.tier-card.featured .tier-plazo strong { color: var(--brand); }
+.tier-tag { font-family: var(--font-serif); font-size: 0.95rem; color: var(--ink-600); margin-top: 18px; line-height: 1.4; }
+.tier-feats { list-style: none; padding: 0; margin: 22px 0 0 0; font-size: 13px; flex: 1; }
+.tier-feats li { padding: 8px 0; border-bottom: 1px solid var(--border); display: flex; gap: 10px; align-items: baseline; line-height: 1.45; color: var(--ink-700); }
+.tier-feats li::before { content: "+"; color: var(--brand); font-weight: 600; flex-shrink: 0; min-width: 12px; }
+.tier-feats li.base { color: var(--ink-500); }
+.tier-feats li.base::before { content: "·"; color: var(--ink-400); font-size: 16px; line-height: 1; }
+@media (max-width: 880px) { .tiers { grid-template-columns: 1fr; } }
+
+/* Comparison table */
+.cmp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-top: 16px;
+}
+.cmp-table thead th {
+  text-align: left;
+  padding: 16px 12px;
+  border-bottom: 1px solid var(--ink-300);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  font-weight: 500;
+}
+.cmp-table thead th.featured { color: var(--brand); border-bottom-color: var(--brand); background: var(--brand-soft); }
+.cmp-table thead th.center { text-align: center; width: 110px; }
+.cmp-table tbody td { padding: 11px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.cmp-table tbody td.center { text-align: center; }
+.cmp-table tbody td.featured-col { background: var(--brand-soft); border-left: 1px solid var(--brand-line); border-right: 1px solid var(--brand-line); }
+.cmp-table tbody tr.group-sep td {
+  background: var(--bg-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  padding: 10px 12px;
+}
+.cmp-table tbody tr.price-row td { font-family: var(--font-serif); font-size: 1.4rem; padding: 18px 12px; color: var(--ink-900); }
+.cmp-table tbody tr.price-row td.featured-col { color: var(--brand); }
+.check { display: inline-block; width: 16px; height: 16px; line-height: 16px; color: var(--ok); font-weight: 600; }
+.dash-cell { color: var(--ink-300); }
+
+/* Timeline */
+.timeline { position: relative; padding: 32px 0; margin: 32px 0; }
+.timeline-track { position: absolute; left: 0; right: 0; top: 60px; height: 2px; background: var(--border); }
+.timeline-track::before { content: ""; position: absolute; left: 0; top: 0; height: 100%; width: 0; background: var(--brand); animation: tl-fill 1.4s ease forwards; }
+@keyframes tl-fill { to { width: 100%; } }
+.timeline-steps { display: grid; grid-template-columns: repeat(6, 1fr); position: relative; }
+.tl-step { position: relative; padding-top: 78px; padding-right: 12px; }
+.tl-step::before {
+  content: "";
+  position: absolute;
+  top: 54px;
+  left: 0;
+  width: 14px;
+  height: 14px;
+  background: white;
+  border: 2px solid var(--brand);
+  border-radius: 999px;
+  z-index: 1;
+}
+.tl-step.done::before { background: var(--brand); }
+.tl-week { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--brand); position: absolute; top: 0; left: 0; }
+.tl-label { font-size: 13.5px; color: var(--ink-700); line-height: 1.4; max-width: 160px; }
+@media (max-width: 860px) {
+  .timeline-track { display: none; }
+  .timeline-steps { grid-template-columns: 1fr; gap: 8px; }
+  .tl-step { padding: 16px 16px 16px 36px; border-left: 2px solid var(--brand); }
+  .tl-step::before { top: 24px; left: -8px; }
+  .tl-week { position: static; display: block; margin-bottom: 4px; }
+}
+
+/* Ecosystem loop */
+.loop {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+  position: relative;
+}
+.loop-stage {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 28px 24px;
+  position: relative;
+}
+.loop-stage::after {
+  content: "→";
+  position: absolute;
+  right: -18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--brand);
+  font-size: 18px;
+  font-family: var(--font-mono);
+  z-index: 1;
+  background: var(--bg);
+  width: 24px;
+  text-align: center;
+}
+.loop-stage:last-child::after { content: "⟲"; color: var(--brand-ink); }
+.loop-num { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--brand); margin-bottom: 8px; }
+.loop-stage h4 { font-family: var(--font-serif); font-weight: 400; font-size: 1.25rem; color: var(--ink-900); margin-bottom: 10px; letter-spacing: -0.01em; }
+.loop-stage p { font-size: 13.5px; color: var(--ink-600); line-height: 1.5; margin: 0; }
+@media (max-width: 860px) {
+  .loop { grid-template-columns: 1fr; }
+  .loop-stage::after { content: "↓"; right: 50%; top: auto; bottom: -16px; transform: translateX(50%); }
+  .loop-stage:last-child::after { content: "⟲"; }
+}
+
+/* Benchmark table */
+.bench-tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.bench-tbl thead th { text-align: left; padding: 16px 14px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-500); font-weight: 500; border-bottom: 1px solid var(--ink-300); }
+.bench-tbl thead th.us { color: var(--brand); background: var(--brand-soft); border-bottom-color: var(--brand); }
+.bench-tbl tbody td { padding: 14px; border-bottom: 1px solid var(--border); vertical-align: top; line-height: 1.45; }
+.bench-tbl tbody td.us { background: var(--brand-soft); border-left: 1px solid var(--brand-line); border-right: 1px solid var(--brand-line); color: var(--ink-900); font-weight: 500; }
+.bench-tbl tbody td.dim-name { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--ink-700); text-transform: uppercase; }
+
+/* CTA Block */
+.cta-block {
+  background: linear-gradient(180deg, var(--bg-card), var(--bg-muted));
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  padding: 56px 48px;
+  text-align: center;
+  margin: 24px 0;
+  position: relative;
+  overflow: hidden;
+}
+.cta-block::before {
+  content: "";
+  position: absolute;
+  top: -120px; left: -60px;
+  width: 280px; height: 280px;
+  background: radial-gradient(circle, rgba(239, 68, 68, 0.06), transparent 70%);
+  pointer-events: none;
+}
+.cta-block h3 { font-family: var(--font-serif); font-weight: 400; font-size: 1.8rem; letter-spacing: -0.02em; margin-bottom: 18px; }
+.cta-block p { color: var(--ink-600); max-width: 560px; margin: 0 auto 32px; font-size: 1rem; }
+.cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 14px 26px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; border-radius: 2px; text-decoration: none; transition: all 0.2s ease; border: 1px solid transparent; cursor: pointer; }
+.btn.primary { background: var(--brand); color: white; }
+.btn.primary:hover { background: var(--brand-ink); }
+.btn.ghost { background: transparent; color: var(--ink-900); border-color: var(--ink-300); }
+.btn.ghost:hover { border-color: var(--ink-900); }
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 56px 0 40px;
+  background: var(--bg-muted);
+  font-size: 13px;
+  color: var(--ink-500);
+}
+.foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; max-width: var(--w-ultra); margin: 0 auto; padding: 0 32px; }
+.foot-grid h5 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-700); margin: 0 0 14px; font-weight: 500; }
+.foot-grid p { line-height: 1.6; }
+.foot-bottom { max-width: var(--w-ultra); margin: 32px auto 0; padding: 24px 32px 0; border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; font-family: var(--font-mono); font-size: 11px; color: var(--ink-400); letter-spacing: 0.04em; }
+@media (max-width: 760px) { .foot-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+/* ============ TOC editorial ============ */
+.toc-section {
+  background: var(--bg-muted);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 64px 0;
+}
+.toc-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 56px;
+  max-width: var(--w-wide);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+.toc-grid .left .eyebrow { margin-bottom: 16px; }
+.toc-grid .left h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.8rem;
+  letter-spacing: -0.022em;
+  line-height: 1.2;
+  color: var(--ink-900);
+  margin-bottom: 14px;
+}
+.toc-grid .left p { font-size: 14px; color: var(--ink-500); line-height: 1.55; }
+.toc-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; }
+.toc-list a {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 18px;
+  padding: 18px 16px 18px 0;
+  border-top: 1px solid var(--border);
+  text-decoration: none;
+  align-items: baseline;
+  transition: padding 0.2s ease;
+}
+.toc-list a:hover { padding-left: 8px; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4)); }
+.toc-list a:hover .toc-num { color: var(--brand); }
+.toc-list a:last-child { border-bottom: 1px solid var(--border); }
+.toc-num { font-family: var(--font-mono); font-size: 11px; color: var(--ink-400); letter-spacing: 0.08em; padding-top: 4px; transition: color 0.2s ease; }
+.toc-ttl { font-family: var(--font-serif); font-size: 1.05rem; color: var(--ink-900); line-height: 1.3; margin-bottom: 4px; }
+.toc-sub { font-size: 12.5px; color: var(--ink-500); line-height: 1.45; }
+@media (max-width: 900px) {
+  .toc-grid { grid-template-columns: 1fr; gap: 24px; padding: 0 22px; }
+  .toc-list { grid-template-columns: 1fr; }
+}
+
+/* ============ Misc ============ */
+.callout {
+  background: var(--brand-soft);
+  border-left: 2px solid var(--brand);
+  padding: 20px 24px;
+  margin: 24px 0;
+  border-radius: 0 4px 4px 0;
+}
+.callout p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--ink-800); }
+.callout strong { color: var(--brand-ink); }
+
+.notas {
+  background: var(--bg-muted);
+  border: 1px solid var(--border);
+  padding: 16px 20px;
+  margin: 20px 0;
+  border-radius: 3px;
+  font-size: 13px;
+  color: var(--ink-600);
+  line-height: 1.55;
+}
+.notas strong { color: var(--ink-900); }
+
+/* Eje card big */
+.eje-stack { display: flex; flex-direction: column; gap: 32px; }
+.eje-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 40px 44px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  position: relative;
+  overflow: hidden;
+}
+.eje-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--brand);
+}
+.eje-tag { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--brand); margin-bottom: 12px; }
+.eje-title { font-family: var(--font-serif); font-weight: 400; font-size: 1.7rem; letter-spacing: -0.018em; line-height: 1.18; color: var(--ink-900); margin-bottom: 18px; }
+.eje-desc { font-size: 1rem; color: var(--ink-600); line-height: 1.6; margin: 0; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.eje-rhs { border-left: 1px solid var(--border); padding-left: 36px; }
+.eje-rhs h5 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-500); font-weight: 500; margin: 0 0 16px; }
+.eje-rhs ul { list-style: none; padding: 0; margin: 0; }
+.eje-rhs ul li { padding: 9px 0 9px 20px; position: relative; font-size: 14px; line-height: 1.55; color: var(--ink-700); border-bottom: 1px dashed var(--border); }
+.eje-rhs ul li:last-child { border-bottom: none; }
+.eje-rhs ul li::before { content: "▸"; position: absolute; left: 0; color: var(--brand); font-size: 10px; top: 12px; }
+@media (max-width: 900px) {
+  .eje-card { grid-template-columns: 1fr; gap: 24px; padding: 32px 28px; }
+  .eje-rhs { border-left: none; border-top: 1px solid var(--border); padding-left: 0; padding-top: 24px; }
+}
+
+/* Consideracion cards */
+.cons-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.cons-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 28px 30px; }
+.cons-card .tag { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brand); margin-bottom: 12px; }
+.cons-card h4 { font-family: var(--font-serif); font-weight: 400; font-size: 1.25rem; letter-spacing: -0.015em; color: var(--ink-900); margin-bottom: 12px; line-height: 1.2; }
+.cons-card p { font-size: 14px; color: var(--ink-600); line-height: 1.6; margin: 0; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+@media (max-width: 800px) { .cons-grid { grid-template-columns: 1fr; } }
+
+/* Dashboard mockup */
+.dash-mock {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0;
+  overflow: hidden;
+  margin: 32px 0;
+  box-shadow: 0 1px 0 var(--border), 0 24px 48px -24px rgba(0,0,0,0.08);
+}
+.dash-mock-head {
+  background: linear-gradient(180deg, var(--bg-muted), var(--bg-card));
+  border-bottom: 1px solid var(--border);
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-500);
+}
+.dash-mock-head .dots { display: flex; gap: 6px; }
+.dash-mock-head .dots i { width: 10px; height: 10px; border-radius: 999px; background: var(--ink-200); display: inline-block; }
+.dash-mock-head .url {
+  flex: 1;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px 14px;
+  color: var(--ink-500);
+  font-size: 11px;
+  text-align: center;
+  max-width: 340px;
+  margin: 0 auto;
+}
+.dash-mock-body {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  min-height: 480px;
+}
+.dash-mock-sidebar {
+  background: var(--bg-muted);
+  border-right: 1px solid var(--border);
+  padding: 20px 16px;
+  font-size: 12px;
+}
+.dash-mock-sidebar h6 {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  margin: 0 0 10px;
+  font-weight: 500;
+}
+.dash-mock-sidebar .filt {
+  padding: 6px 8px;
+  margin-bottom: 4px;
+  border-radius: 3px;
+  color: var(--ink-700);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.dash-mock-sidebar .filt.active { background: white; border: 1px solid var(--brand-line); color: var(--ink-900); }
+.dash-mock-sidebar .filt i { width: 8px; height: 8px; border-radius: 2px; background: var(--ink-300); flex-shrink: 0; }
+.dash-mock-sidebar .filt.active i { background: var(--brand); }
+.dash-mock-sidebar .sec-block { margin-bottom: 24px; }
+.dash-mock-main { padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.dash-kpi {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 18px;
+  font-family: var(--font-serif);
+}
+.dash-kpi .lbl { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-500); }
+.dash-kpi .val { font-size: 1.8rem; color: var(--ink-900); line-height: 1; margin-top: 8px; letter-spacing: -0.02em; }
+.dash-chart {
+  grid-column: span 2;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 18px;
+}
+.dash-chart .lbl { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-500); margin-bottom: 14px; }
+.mini-bars { display: flex; align-items: end; gap: 4px; height: 100px; }
+.mini-bars .mb {
+  flex: 1;
+  background: linear-gradient(180deg, #ef4444, #b91c1c);
+  border-radius: 2px 2px 0 0;
+  opacity: 0.85;
+}
+@media (max-width: 760px) {
+  .dash-mock-body { grid-template-columns: 1fr; }
+  .dash-mock-sidebar { border-right: none; border-bottom: 1px solid var(--border); display: flex; gap: 16px; padding: 14px; }
+  .dash-mock-sidebar .sec-block { margin-bottom: 0; }
+  .dash-mock-main { grid-template-columns: 1fr; }
+}
+
+/* Section divider — ecosistema */
+.eco-divider {
+  background: linear-gradient(180deg, var(--bg), var(--bg-muted));
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 80px 0;
+  text-align: center;
+}
+.eco-divider .eyebrow { justify-content: center; margin-bottom: 18px; }
+.eco-divider h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  letter-spacing: -0.022em;
+  line-height: 1.25;
+  color: var(--ink-900);
+  max-width: 720px;
+  margin: 0 auto 22px;
+}
+.eco-divider p {
+  font-size: 1.05rem;
+  color: var(--ink-600);
+  max-width: 580px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.eco-rule {
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: var(--brand);
+  margin: 36px auto 0;
+}
+
+/* Number indices */
+.idx-toc {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--border);
+  margin: 0;
+}
+.idx-item {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 18px;
+  align-items: baseline;
+  text-decoration: none;
+  color: var(--ink-800);
+  transition: background 0.15s ease;
+}
+.idx-item:nth-child(odd) { border-right: 1px solid var(--border); }
+.idx-item:hover { background: var(--bg-muted); }
+.idx-item .n { font-family: var(--font-mono); font-size: 11px; color: var(--ink-400); letter-spacing: 0.06em; }
+.idx-item .t { font-family: var(--font-serif); font-size: 1rem; color: var(--ink-900); line-height: 1.35; }
+.idx-item .s { font-size: 12px; color: var(--ink-500); margin-top: 4px; line-height: 1.4; }
+@media (max-width: 700px) { .idx-toc { grid-template-columns: 1fr; } .idx-item { border-right: none !important; } }
+
+/* Reveal animation */
+.reveal { opacity: 0; transform: translateY(20px); animation: reveal 0.8s ease forwards; }
+.reveal.d1 { animation-delay: 0.1s; }
+.reveal.d2 { animation-delay: 0.2s; }
+.reveal.d3 { animation-delay: 0.3s; }
+.reveal.d4 { animation-delay: 0.4s; }
+.reveal.d5 { animation-delay: 0.5s; }
+@keyframes reveal { to { opacity: 1; transform: translateY(0); } }
+
+/* Print */
+@media print {
+  .nav, .sidenav, .cta-block, footer { display: none !important; }
+  body::before { display: none; }
+  section { padding: 32px 0; page-break-inside: avoid; }
+  .hero { padding: 32px 0; }
+  .chart-card, .kpi-grid, .tier-card { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ TOP NAV ============ -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand"><span class="dot"></span> JXBS &nbsp;·&nbsp; Propuesta UTLVTE</a>
+    <div class="nav-links">
+      <a href="#ejes">Alcance</a>
+      <a href="#metodologia">Metodología</a>
+      <a href="#cobertura">Cobertura</a>
+      <a href="#tiers">Inversión</a>
+      <a href="#ecosistema">Ecosistema</a>
+    </div>
+    <a href="#decision" class="nav-cta">Decisión</a>
+  </div>
+</nav>
+
+<!-- ============ STICKY LEFT RAIL ============ -->
+<aside class="sidenav" aria-label="Índice lateral">
+  <a href="#ejes"><span class="nn">02</span><span>Alcance</span></a>
+  <a href="#consideraciones"><span class="nn">03</span><span>Consideraciones</span></a>
+  <a href="#metodologia"><span class="nn">04</span><span>Metodología</span></a>
+  <a href="#cobertura"><span class="nn">05</span><span>Cobertura</span></a>
+  <a href="#entregables"><span class="nn">06</span><span>Entregables</span></a>
+  <a href="#demo"><span class="nn">07</span><span>Demo</span></a>
+  <a href="#benchmark"><span class="nn">08</span><span>Benchmark</span></a>
+  <a href="#tiers"><span class="nn">09</span><span>Inversión</span></a>
+  <a href="#cronograma"><span class="nn">11</span><span>Cronograma</span></a>
+  <a href="#ecosistema"><span class="nn">12</span><span>Ecosistema</span></a>
+</aside>
+
+<!-- ============ HERO ============ -->
+<header id="top" class="shell hero">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow reveal">Propuesta de servicios · junio 2026</p>
+      <h1 class="reveal d1" style="margin-top:28px;">
+        <em>Estudio de pertinencia</em> y diseño de<br/>
+        10 nuevas carreras · UTLVTE
+      </h1>
+      <p class="hero-subtitle reveal d2">
+        Estudio de pertinencia de la oferta académica de grado de la Universidad Técnica "Luis Vargas Torres" de Esmeraldas, con data nacional de mercado laboral, validez estadística declarada y el fundamento técnico para diseñar 10 nuevas carreras conforme a la normativa del CES.
+      </p>
+    </div>
+    <aside class="hero-side reveal d3">
+      <dl class="hero-meta">
+        <dt>De</dt>            <dd>Felipe Coello<br/><span style="color:var(--ink-500);">JXBS · Inteligencia de mercado laboral</span></dd>
+        <dt>Para</dt>           <dd>Rectorado · UTLVTE Esmeraldas</dd>
+        <dt>Atención</dt>       <dd>Dr. Girard Vernaza, PhD (Rector)<br/><span style="color:var(--ink-500);">Ing. Elizabeth Canchingre, PhD (Vicerrectora Académica)</span></dd>
+        <dt>Alcance</dt>        <dd>Pertinencia + 10 carreras de grado</dd>
+        <dt>Validez</dt>        <dd>30 días naturales</dd>
+      </dl>
+    </aside>
+  </div>
+
+  <!-- KPI grid · Cuatro Pilares -->
+  <div class="kpi-grid reveal d4">
+    <div class="kpi">
+      <div class="kpi-label">Respaldo metodológico</div>
+      <div class="kpi-value" style="font-size:1.9rem; line-height:1.05;">CEDEFOP</div>
+      <div class="kpi-sub">Bar académico Sweet Spot Skills Panorama con validez declarada por carrera. Defendible ante CES y acreditadoras internacionales.</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Cobertura nacional</div>
+      <div class="kpi-value">24 <span style="font-family:var(--font-sans); font-size:0.95rem; font-weight:400; color:var(--ink-500); letter-spacing:0;">provincias</span></div>
+      <div class="kpi-sub">Todas las provincias del Ecuador. Sector público y privado. Triangulación contra encuesta oficial nacional de empleo INEC ENEMDU.</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Acceso al dashboard</div>
+      <div class="kpi-value">Día 1</div>
+      <div class="kpi-sub">UTLVTE accede al corpus vigente desde la firma y observa la evolución del dataset en vivo durante todo el período del estudio.</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Nuevas carreras a fundamentar</div>
+      <div class="kpi-value">10</div>
+      <div class="kpi-sub">Diseño completo conforme al CES, sustentado en demanda real del mercado laboral regional y nacional.</div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ §1 RESUMEN ============ -->
+<section id="resumen">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 01 — Resumen ejecutivo</div>
+      <div class="title">
+        <h2>Un estudio de pertinencia con datos reales, para asegurar el futuro de sus estudiantes.</h2>
+        <p class="lede">JXBS opera el ecosistema de empleabilidad para Latinoamérica. Aportamos la data nacional de mercado laboral que ninguna consultora tradicional tiene, para fundamentar con evidencia qué carreras debe abrir la UTLVTE — y diseñarlas conforme al CES junto a un equipo académico especializado.</p>
+      </div>
+    </div>
+
+    <div class="text justify">
+      <p>JXBS opera el ecosistema de empleabilidad para Latinoamérica. Hoy estamos activos en Ecuador, Perú y Colombia, con más de <strong>77.000 perfiles evaluados</strong>, <strong>600 empresas reclutando graduados</strong> y <strong>20 universidades aliadas</strong> conectadas a la red. Universidades como la UTLVTE ya usan nuestra inteligencia de mercado para decidir su oferta académica.</p>
+
+      <p>Esta propuesta cubre los dos componentes que la UTLVTE necesita: <strong>(1)</strong> un estudio de pertinencia de la oferta de grado actual frente a la demanda real del territorio de Esmeraldas y del país; y <strong>(2)</strong> el fundamento y diseño de <strong>10 nuevas carreras de grado</strong> conforme a la normativa del CES, con proyección a 10 años. La diferencia de fondo: lo sustentamos con <strong>datos reales del mercado laboral</strong>, no con encuestas puntuales ni tableros vacíos.</p>
+
+      <h3 style="margin-top:36px; margin-bottom:16px; font-family:var(--font-serif); font-weight:400; font-size:1.3rem; letter-spacing:-0.015em;">Lo que la UTLVTE recibe en este estudio</h3>
+      <ul class="clean">
+        <li><span><strong>Estudio de mercado y pertinencia defendible ante el CES.</strong> Bar metodológico Sweet Spot CEDEFOP-grade con validez estadística declarada (Robusta, Moderada o Cobertura Inferencial por Sector). Cada vacante incluye su trazabilidad al enlace de publicación original; cada habilidad se mapea a estándares internacionales de clasificación ocupacional (ESCO / CIUO-08); cada análisis declara su nivel de confianza estadística. Procedimiento auditable de punta a punta.</span></li>
+        <li><span><strong>Diseño completo de 10 nuevas carreras de grado conforme al CES.</strong> Para cada carrera priorizada por evidencia de demanda: denominación, justificación, objetivos, perfiles de ingreso/egreso, malla curricular con resultados de aprendizaje, modalidad y titulación, en los formatos oficiales del CES, con los documentos justificativos para su aprobación. Lo lidera un equipo académico especializado en educación superior.</span></li>
+        <li><span><strong>Dashboard institucional live desde el día uno.</strong> La UTLVTE accede al <em>corpus vigente</em> — vacantes y empleadores ya verificados y clasificados del mercado laboral ecuatoriano — desde la firma, y observa la evolución del dataset en vivo. Por área: habilidades técnicas Top demandadas, competencias blandas mapeadas al diccionario JXBS de 30 competencias, distribución sector público / privado / mixto, mapa geográfico, badge de validez en cada vista. Filtros interactivos con drill-down hasta la vacante individual y su enlace original.</span></li>
+        <li><span><strong>Reporte PDF descargable.</strong> Documento autosuficiente con narrativa, gráficos, tablas y recomendaciones (mantener / actualizar / eliminar carreras) para presentar como evidencia ante el CES y el Consejo Superior Universitario.</span></li>
+        <li><span><strong>Cobertura del sector público y privado del Ecuador.</strong> El estudio integra la bolsa de empleo del sector público (concursos de méritos y demás canales oficiales del Estado), las plataformas privadas indexadas del mercado y la red propia de empleadores activos de JXBS — con foco territorial en Esmeraldas y la sede de La Concordia.</span></li>
+        <li><span><strong>Evidencia que ninguna consultora tradicional puede igualar.</strong> Mientras otros estudios se basan en encuestas puntuales, el nuestro se sustenta en una base de datos nacional viva del mercado laboral. Inversión clara y entregables de calidad superior — ver §09.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ §2 TRES EJES ============ -->
+<section id="ejes">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 02 — Alcance de la propuesta</div>
+      <div class="title">
+        <h2>Tres componentes que cubren el objeto completo del estudio.</h2>
+        <p class="lede">El requerimiento de la UTLVTE combina inteligencia de mercado laboral con diseño curricular. Lo resolvemos en tres componentes que se encadenan: la evidencia de demanda fundamenta la evaluación de pertinencia, y ambas fundamentan el diseño de las 10 nuevas carreras.</p>
+      </div>
+    </div>
+
+    <div class="wide eje-stack">
+      <!-- EJE 1 -->
+      <article class="eje-card">
+        <div>
+          <div class="eje-tag">Componente 01</div>
+          <h3 class="eje-title">Estudio de mercado laboral: demanda real del territorio y del país</h3>
+          <p class="eje-desc">Identificamos qué ocupaciones, sectores y competencias demanda hoy el mercado laboral de Esmeraldas, la región y el país — con datos reales de miles de vacantes, no con encuestas puntuales. El cruce con estándares internacionales de clasificación ocupacional (ESCO / CIUO-08) asegura comparabilidad y defensibilidad ante acreditación.</p>
+          <p class="eje-desc" style="margin-top:16px;">El reporte entrega el mapa de <strong>demanda por sector y ocupación</strong>, las <strong>brechas de talento</strong>, la <strong>empleabilidad</strong> y las <strong>áreas emergentes</strong> que aún no tienen oferta académica — el insumo directo para decidir qué carreras nuevas abrir.</p>
+        </div>
+        <div class="eje-rhs">
+          <h5>Lo que recibe la UTLVTE</h5>
+          <ul>
+            <li>Demanda laboral por sector y ocupación, territorial (Esmeraldas / La Concordia) y nacional</li>
+            <li>Top de habilidades técnicas y competencias blandas demandadas, mapeadas al diccionario JXBS de 30 competencias estandarizadas</li>
+            <li>Brechas de talento y áreas emergentes / sectores estratégicos sin oferta académica vigente</li>
+            <li>Empleabilidad y distribución sector público / privado / mixto</li>
+            <li>Cruzado con estándares internacionales de clasificación ocupacional (ESCO / CIUO-08)</li>
+            <li>Análisis Sweet Spot CEDEFOP-grade · validez declarada · triangulación INEC ENEMDU</li>
+            <li>Bases de datos, cuadros estadísticos y dashboards navegables como anexo</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- EJE 2 -->
+      <article class="eje-card">
+        <div>
+          <div class="eje-tag">Componente 02</div>
+          <h3 class="eje-title">Evaluación de pertinencia de la oferta académica actual</h3>
+          <p class="eje-desc">Cruzamos la oferta de grado vigente de la UTLVTE contra la demanda real del mercado para diagnosticar su pertinencia: qué carreras están alineadas con las necesidades del territorio, cuáles muestran brechas y cuáles requieren ajustes. El análisis se sustenta en evidencia, no en percepción.</p>
+          <p class="eje-desc" style="margin-top:16px;">Para cada carrera existente entregamos una <strong>recomendación fundamentada</strong> — mantener, actualizar o eliminar — con su nivel de validez estadística declarado. Es la base técnica que el CES exige para justificar decisiones sobre la oferta académica.</p>
+        </div>
+        <div class="eje-rhs">
+          <h5>Lo que recibe la UTLVTE</h5>
+          <ul>
+            <li>Diagnóstico de pertinencia de cada carrera de grado vigente frente a la demanda del mercado</li>
+            <li>Identificación de brechas entre la oferta académica actual y lo que pide el territorio</li>
+            <li>Recomendaciones por carrera: mantener / actualizar / eliminar, con evidencia</li>
+            <li>Análisis FODA cualitativo y cuantitativo de la oferta académica</li>
+            <li>Caracterización del perfil del potencial estudiante y de la competencia académica regional/nacional</li>
+            <li>Alineación con el Modelo de Evaluación del CES/CACES (Indicador de Oferta Académica)</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- EJE 3 -->
+      <article class="eje-card">
+        <div>
+          <div class="eje-tag">Componente 03</div>
+          <h3 class="eje-title">Fundamento y diseño de 10 nuevas carreras de grado</h3>
+          <p class="eje-desc">Con la evidencia de demanda y el diagnóstico de pertinencia, priorizamos y diseñamos 10 nuevas carreras de grado acordes a las necesidades actuales y futuras del territorio. El diseño curricular completo lo lidera un equipo académico especializado en educación superior, conforme a la normativa del CES.</p>
+          <p class="eje-desc" style="margin-top:16px;">Cada carrera se entrega con su <strong>denominación, justificación, perfiles de ingreso/egreso, malla curricular con resultados de aprendizaje, modalidad y titulación</strong>, en los formatos oficiales del CES y con los documentos justificativos listos para su aprobación.</p>
+        </div>
+        <div class="eje-rhs">
+          <h5>Lo que recibe la UTLVTE</h5>
+          <ul>
+            <li>10 nuevas carreras de grado priorizadas por evidencia de demanda real</li>
+            <li>Por carrera: denominación, justificación, objetivos, perfiles de ingreso/egreso</li>
+            <li>Malla curricular con resultados de aprendizaje, estrategias metodológicas y de evaluación</li>
+            <li>Modalidad y opciones de titulación, con criterios de pertinencia e innovación</li>
+            <li>Formatos y anexos oficiales del CES + documentos justificativos para aprobación</li>
+            <li>Identificación de recursos de implementación por carrera: infraestructura, talento humano y equipamiento</li>
+            <li>Proyección a 10 años · alineación a LOES, Reglamentos del CES y CACES</li>
+            <li>Entrega en físico y digital · informe final en Word editable + PDF + archivos fuente</li>
+            <li>Transferencia metodológica al equipo académico de la Universidad</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ §3 CONSIDERACIONES ============ -->
+<section id="consideraciones">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 03 — Consideraciones técnicas</div>
+      <div class="title">
+        <h2>Cuatro ámbitos donde la naturaleza del ejercicio profesional cambia la lectura del dato.</h2>
+        <p class="lede">En el sector salud, las carreras del sector público y el libre ejercicio, la inserción laboral no siempre aparece en las plataformas privadas. La propuesta atiende cada ámbito con cobertura específica y declara honestamente la limitación cuando aplica — clave para un estudio defendible ante el CES.</p>
+      </div>
+    </div>
+
+    <div class="text justify">
+      <blockquote class="pull-quote">
+        Las publicaciones de vacantes son una de las fuentes más oportunas y granulares para anticipar la evolución de las competencias demandadas por el mercado laboral; su análisis sistemático a escala temporal, combinado con técnicas de estimación para muestras pequeñas, es el estándar metodológico actual.
+        <span class="attr">Marco metodológico CEDEFOP Skills Panorama</span>
+      </blockquote>
+    </div>
+
+    <div class="wide" style="margin-top:56px;">
+      <div class="cons-grid">
+        <div class="cons-card">
+          <div class="tag">3.1 · Carreras con ejercicio profesional regulado por el Estado</div>
+          <h4>Plazas estructurales del sistema público + libre ejercicio</h4>
+          <p>Para los ámbitos donde el ejercicio profesional está regulado o concentrado en instituciones públicas (sistemas sectoriales del Estado, plazas estructurales del sistema público, concursos de méritos y oposición), el estudio integra todas las plazas publicadas en <strong>encuentraempleo.gob.ec</strong>, plataforma única del sector público ecuatoriano. Para los perfiles con alta proporción de libre ejercicio profesional puro, aplica Cobertura Inferencial por Sector con proxy macro <strong>INEC ENEMDU</strong> y declara el nivel de validez en cada vista.</p>
+        </div>
+        <div class="cons-card">
+          <div class="tag">3.2 · Carreras con doble canal Estado + sector privado del área</div>
+          <h4>Empleadores públicos y privados clasificados aparte</h4>
+          <p>Para los ámbitos donde el empleador puede ser indistintamente del Estado o del sector privado del área (servicios financieros, contabilidad, gestión administrativa, banca), el estudio cubre ambos canales y clasifica cada empleador como público, privado o mixto. Esto permite a Vicerrectorado Académico analizar la oferta diferenciada por sector y construir el perfil ocupacional sin mezclar canales de inserción distintos.</p>
+        </div>
+        <div class="cons-card">
+          <div class="tag">3.3 · Carreras con plazas estructurales vía concursos oficiales</div>
+          <h4>Concursos del organismo rector + oferta privada agregada</h4>
+          <p>Para los ámbitos donde las plazas del sistema público se acceden vía concursos oficiales del organismo rector de la cartera correspondiente, el estudio integra los concursos vigentes en <strong>encuentraempleo.gob.ec</strong> con la oferta privada agregada (instituciones particulares y mixtas). El reporte entrega el panorama completo de empleabilidad de la especialidad sin reducirla a un solo canal.</p>
+        </div>
+        <div class="cons-card">
+          <div class="tag">3.4 · Carreras con ejercicio mixto corporativo + libre + estatal</div>
+          <h4>Tres canales integrados con triangulación</h4>
+          <p>Para los ámbitos donde conviven tres modos de ejercicio (corporativo en organizaciones del área, libre ejercicio profesional independiente y carrera dentro del Estado), el estudio cubre los tres canales: bolsas corporativas del sector privado para el ejercicio en organizaciones, plataformas de profesionales en libre ejercicio para el ejercicio independiente, y <strong>encuentraempleo.gob.ec</strong> para la carrera estatal. El libre ejercicio puro se complementa con triangulación a través de Cobertura Inferencial por Sector y la limitación queda declarada en cada vista.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text" style="margin-top:64px;">
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.5rem; letter-spacing:-0.015em; margin-bottom:14px;">3.6 · Combinamos data dura con criterio académico</h3>
+      <p>El estudio combina dos fortalezas: la <strong>evidencia de mercado laboral</strong> que aporta JXBS (data nacional real, defendible) y el <strong>criterio académico-curricular</strong> de un equipo especializado en educación superior que diseña las 10 carreras conforme al CES. Se sustenta en el bar metodológico <strong>Sweet Spot CEDEFOP-grade</strong> respaldado en marcos públicos oficiales del Ecuador (INEC ENEMDU), lo que asegura alineación con el regulador (CES, CACES) y con las acreditadoras internacionales.</p>
+
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.5rem; letter-spacing:-0.015em; margin-top:32px; margin-bottom:14px;">3.7 · Qué puede y qué no puede ofrecer el estudio</h3>
+      <p>Por transparencia, declaramos los límites del estudio:</p>
+      <ul class="dash">
+        <li>La capa de datos infiere la demanda del lenguaje agregado de miles de vacantes; la complementamos con levantamiento primario (encuestas, entrevistas y grupos focales a empleadores, egresados, docentes y estudiantes de 3ro de bachillerato (BGU)) durante el estudio.</li>
+        <li>No cubre el libre ejercicio profesional puro con baja densidad de publicación digital. Se aplica Cobertura Inferencial por Sector con proxy INEC ENEMDU y la limitación queda declarada en cada vista.</li>
+        <li>El diseño curricular de las 10 carreras lo ejecuta el equipo académico especializado; JXBS aporta la evidencia de mercado que lo fundamenta.</li>
+        <li>No entrega información personal identificable de graduados salvo bajo acuerdo específico, sujeto a la LOPDP.</li>
+        <li>El refresh continuo del dataset más allá del estudio es una característica del ecosistema completo (ver §12), no del estudio puntual.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ §4 METODOLOGÍA ============ -->
+<section id="metodologia">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 04 — Metodología y validez estadística</div>
+      <div class="title">
+        <h2>Cómo se construye el dataset y por qué la validez se declara carrera por carrera.</h2>
+        <p class="lede">La validez no es una propiedad del estudio en conjunto. Es una propiedad por carrera. Esta sección explica el procedimiento, declara los umbrales y deja claro por qué la cobertura es robusta donde hay densidad y conservadora donde no.</p>
+      </div>
+    </div>
+
+    <div class="text justify">
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.4rem; letter-spacing:-0.015em; margin-bottom:14px;">Cómo se construye el dataset del estudio</h3>
+      <p>El estudio se sustenta en un <strong>dataset acumulado del ecosistema JXBS</strong> que combina dos componentes: el <strong>corpus vigente del mercado laboral ecuatoriano</strong> y un <strong>período de observación activa</strong> que arranca a la firma del contrato y cierra en la fecha de corte del estudio, durante el cual se incorporan al dataset las vacantes nuevas. La combinación de ambos componentes resuelve la tensión natural entre tener volumen suficiente para análisis estadístico y mantener la lectura del mercado al día.</p>
+
+      <p>Las cinco fuentes de origen del dataset son: <strong>(1)</strong> la bolsa de empleo propia de la red JXBS con más de 600 empresas activas, <strong>(2)</strong> agregadores indexados de oportunidades laborales en línea, <strong>(3)</strong> fuentes públicas indexadas del sector productivo, <strong>(4)</strong> partnerships oficiales con plataformas de empleabilidad y <strong>(5)</strong> organizaciones del sector productivo y educativo del Ecuador. Diversificar el origen reduce el sesgo de cobertura de cualquier plataforma individual, en línea con la práctica de <strong>CEDEFOP Skills Panorama</strong> para estudios prospectivos de demanda ocupacional.</p>
+
+      <p>Cada vacante del dataset incluye un <strong>enlace a su publicación original</strong> al momento del reporte. UTLVTE puede consultarlas durante el período de revisión. Las vacantes son temporales y pueden cerrarse o retirarse tras su expiración natural sin afectar la validez del análisis estadístico ya construido sobre ellas.</p>
+
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.4rem; letter-spacing:-0.015em; margin-top:40px; margin-bottom:14px;">Corpus vigente y observación activa: por qué frescura es decisión metodológica</h3>
+
+      <p>Un estudio de pertinencia proyectado a diez años necesita leer la dirección actual del mercado, no su pasado. Por eso el componente activo del dataset (desde la firma hasta la fecha de corte) es el que más pesa en la lectura final del reporte. Es la lectura más cercana al momento en que UTLVTE toma sus decisiones de malla.</p>
+
+      <p>El corpus vigente del ecosistema sostiene la masa estadística necesaria para análisis sectorial al momento de la firma del contrato (más de 10.000 vacantes verificadas de los últimos tres meses), mientras que el período de observación activa aporta la pertinencia de los meses inmediatamente anteriores al estudio. El reporte final se entrega con el dataset al cierre del estudio, con el componente activo dominando la última ventana visible.</p>
+
+      <p>Esta mecánica resuelve la tensión natural entre dos exigencias del estudio. <strong>Mantener actualidad</strong>: una decisión de oferta académica a diez años no puede sustentarse en demanda observada hace tiempo. <strong>Alcanzar volumen estadísticamente confiable</strong>: un período demasiado corto no llega al umbral mínimo para análisis sectorial. La combinación de ambos criterios mantiene la información fresca y la estadística sólida.</p>
+    </div>
+
+    <!-- Dataset growth projection chart -->
+    <div class="wide" style="margin-top: 28px; margin-bottom: 28px;">
+      <div class="chart-card">
+        <div class="chart-head">
+          <h4>Evolución del dataset · corpus vigente + observación activa hasta el corte (período del estudio · 120 días)</h4>
+          <div class="legend">
+            <span><i style="background:#cbcbc3;"></i> Corpus vigente · últimos 3 meses</span>
+            <span><i style="background:linear-gradient(135deg,#ef4444,#b91c1c);"></i> Observación activa del estudio</span>
+            <span><i style="background:transparent; border:1.5px dashed #6a6a6a; border-radius:0;"></i> Volumen mínimo de referencia (10K)</span>
+          </div>
+        </div>
+
+        <svg viewBox="0 0 720 320" width="100%" height="320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Evolución del dataset · corpus vigente más observación activa">
+          <defs>
+            <linearGradient id="grayBarGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#b8b8af" stop-opacity="0.85"/>
+              <stop offset="100%" stop-color="#cbcbc3" stop-opacity="0.55"/>
+            </linearGradient>
+            <linearGradient id="redBarGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ef4444" stop-opacity="0.92"/>
+              <stop offset="100%" stop-color="#b91c1c" stop-opacity="0.75"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Grid horizontal -->
+          <g stroke="#e8e4dd" stroke-width="1">
+            <line x1="80" y1="40" x2="700" y2="40"/>
+            <line x1="80" y1="95" x2="700" y2="95"/>
+            <line x1="80" y1="150" x2="700" y2="150"/>
+            <line x1="80" y1="205" x2="700" y2="205"/>
+            <line x1="80" y1="260" x2="700" y2="260"/>
+          </g>
+
+          <!-- Y-axis labels (vacantes acumuladas) · 0 → 16K, 4K incrementos -->
+          <g font-family="JetBrains Mono, monospace" font-size="10" fill="#6a6a6a" text-anchor="end">
+            <text x="72" y="44">16K</text>
+            <text x="72" y="99">12K</text>
+            <text x="72" y="154">8K</text>
+            <text x="72" y="209">4K</text>
+            <text x="72" y="264">0</text>
+          </g>
+
+          <!-- Target line at 10K (y = 122.5) -->
+          <line x1="80" y1="122" x2="700" y2="122" stroke="#6a6a6a" stroke-width="1.2" stroke-dasharray="4 4"/>
+          <text x="700" y="117" font-family="JetBrains Mono, monospace" font-size="10" fill="#6a6a6a" text-anchor="end">Volumen mínimo · 10K</text>
+
+          <!-- Gray bars · Corpus vigente (M-3, M-2, M-1). Bar width 60, gap 28 -->
+          <!-- Y scale: 1K = 13.75px, y = 260 - K*13.75 -->
+          <rect x="84" y="219" width="60" height="41" fill="url(#grayBarGrad)" rx="2"/>
+          <text x="114" y="213" font-family="JetBrains Mono, monospace" font-size="11" fill="#6a6a6a" text-anchor="middle" font-weight="500">3K</text>
+
+          <rect x="172" y="177" width="60" height="83" fill="url(#grayBarGrad)" rx="2"/>
+          <text x="202" y="171" font-family="JetBrains Mono, monospace" font-size="11" fill="#6a6a6a" text-anchor="middle" font-weight="500">6K</text>
+
+          <rect x="260" y="122" width="60" height="138" fill="url(#grayBarGrad)" rx="2"/>
+          <text x="290" y="116" font-family="JetBrains Mono, monospace" font-size="11" fill="#6a6a6a" text-anchor="middle" font-weight="600">10K</text>
+
+          <!-- Firma marker between bar 3 and bar 4 -->
+          <line x1="340" y1="40" x2="340" y2="260" stroke="#ef4444" stroke-width="1" stroke-dasharray="2 3"/>
+          <text x="340" y="32" font-family="JetBrains Mono, monospace" font-size="10" fill="#ef4444" text-anchor="middle" letter-spacing="1.5">FIRMA · T+0</text>
+
+          <!-- Red bars · Observación activa (T+2, T+4, T+6, T+8) -->
+          <rect x="348" y="95" width="60" height="165" fill="url(#redBarGrad)" rx="2"/>
+          <text x="378" y="89" font-family="JetBrains Mono, monospace" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="500">12K</text>
+
+          <rect x="436" y="74" width="60" height="186" fill="url(#redBarGrad)" rx="2"/>
+          <text x="466" y="68" font-family="JetBrains Mono, monospace" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="500">13.5K</text>
+
+          <rect x="524" y="60" width="60" height="200" fill="url(#redBarGrad)" rx="2"/>
+          <text x="554" y="54" font-family="JetBrains Mono, monospace" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="500">14.5K</text>
+
+          <rect x="612" y="40" width="60" height="220" fill="url(#redBarGrad)" rx="2"/>
+          <text x="642" y="34" font-family="JetBrains Mono, monospace" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="700">16K</text>
+
+          <!-- X-axis time labels -->
+          <g font-family="JetBrains Mono, monospace" font-size="10" fill="#6a6a6a" text-anchor="middle">
+            <text x="114" y="280">M-3</text>
+            <text x="202" y="280">M-2</text>
+            <text x="290" y="280">M-1</text>
+            <text x="378" y="280">T+2 sem</text>
+            <text x="466" y="280">T+4 sem</text>
+            <text x="554" y="280">T+6 sem</text>
+            <text x="642" y="280">T+8 sem</text>
+          </g>
+
+          <!-- X-axis line -->
+          <line x1="80" y1="260" x2="700" y2="260" stroke="#2a2a2a" stroke-width="1.5"/>
+
+          <!-- Bracket label corpus vigente -->
+          <line x1="84" y1="295" x2="320" y2="295" stroke="#6a6a6a" stroke-width="1"/>
+          <text x="202" y="310" font-family="Inter, sans-serif" font-size="11" fill="#6a6a6a" text-anchor="middle" font-style="italic">+10K vacantes (últimos 3 meses)</text>
+
+          <!-- Bracket label observación activa -->
+          <line x1="348" y1="295" x2="672" y2="295" stroke="#ef4444" stroke-width="1"/>
+          <text x="510" y="310" font-family="Inter, sans-serif" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="500">+6K vacantes en período activo · cierre del estudio ~16K</text>
+        </svg>
+
+        <div class="notas">
+          <strong>Lectura.</strong> El corpus vigente (gris) consolida más de 10.000 vacantes verificadas de los últimos tres meses al momento de la firma del contrato. El período de observación activa (rojo) suma vacantes nuevas durante todo el período del estudio (120 días); el dataset crece a aproximadamente 16K vacantes al cierre. UTLVTE accede al dashboard desde el día uno y observa el crecimiento en vivo durante todo el período activo. La proyección es referencial — el dataset real al cierre puede superar el target conforme avance la observación activa.
+        </div>
+      </div>
+    </div>
+
+    <div class="text justify">
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.4rem; letter-spacing:-0.015em; margin-top:24px; margin-bottom:14px;">Por qué la validez se declara carrera por carrera</h3>
+
+      <p>La densidad de vacantes digitales no es uniforme entre carreras. Una carrera con miles de vacantes mensuales soporta análisis directo a nivel de carrera; una carrera con menos de treinta vacantes en el período requiere análisis sectorial con técnica estadística apropiada. Reportarlas como si tuvieran el mismo nivel de confianza estadística sería engañoso ante el CES o ante acreditadoras internacionales. Por eso el estudio declara explícitamente, <strong>carrera por carrera y vista por vista</strong>, en cuál de los tres niveles de validez se encuentra el dato que se muestra. Esta transparencia es exigencia del bar metodológico <strong>Sweet Spot CEDEFOP</strong> y permite a Vicerrectorado Académico pesar la representatividad de cada lectura al tomar decisiones de oferta académica defendibles ante CES y acreditadoras internacionales.</p>
+
+      <p>El estudio aplica metodología <strong>Sweet Spot CEDEFOP-grade</strong> (CEDEFOP Skills Panorama). Por carrera, el reporte declara explícitamente su nivel de validez en tres niveles:</p>
+    </div>
+
+    <div class="wide" style="margin-top: 8px; margin-bottom: 28px;">
+      <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap: 14px;" class="validez-niveles">
+        <div style="background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid #ef4444; border-radius: 4px; padding: 22px 22px;">
+          <div style="font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: #b91c1c; font-weight: 600; margin-bottom: 8px;">Robusta</div>
+          <div style="font-family: var(--font-serif); font-weight: 400; font-size: 1.1rem; color: var(--ink-900); margin-bottom: 12px;">≥100 vacantes en la ventana de demanda activa</div>
+          <div style="font-size: 13.5px; color: var(--ink-600); line-height: 1.55;">Análisis directo por carrera: Top 10 competencias profesionales técnicas, Top 10 habilidades blandas / conductuales, tendencia trimestral.</div>
+        </div>
+        <div style="background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid #f59e0b; border-radius: 4px; padding: 22px 22px;">
+          <div style="font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: #b45309; font-weight: 600; margin-bottom: 8px;">Moderada</div>
+          <div style="font-family: var(--font-serif); font-weight: 400; font-size: 1.1rem; color: var(--ink-900); margin-bottom: 12px;">30–99 vacantes en la ventana de demanda activa</div>
+          <div style="font-size: 13.5px; color: var(--ink-600); line-height: 1.55;">Análisis confiable con N declarado explícitamente en cada vista del reporte.</div>
+        </div>
+        <div style="background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid #94a3b8; border-radius: 4px; padding: 22px 22px;">
+          <div style="font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: #64748b; font-weight: 600; margin-bottom: 8px;">Cobertura Inferencial por Sector</div>
+          <div style="font-family: var(--font-serif); font-weight: 400; font-size: 1.1rem; color: var(--ink-900); margin-bottom: 12px;">&lt;30 vacantes en la ventana de demanda activa</div>
+          <div style="font-size: 13.5px; color: var(--ink-600); line-height: 1.55;">Small Area Estimation (Rao &amp; Molina, 2015) con proxy sectorial INEC ENEMDU.</div>
+        </div>
+      </div>
+      <style>@media (max-width: 800px) { .validez-niveles { grid-template-columns: 1fr !important; } }</style>
+    </div>
+
+    <div class="text justify">
+
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.4rem; letter-spacing:-0.015em; margin-top:40px; margin-bottom:14px;">Small Area Estimation para carreras de baja densidad</h3>
+
+      <p>Cuando la muestra directa de una carrera es inferior a 30 vacantes, el reporte aplica <strong>Small Area Estimation (SAE)</strong>, la metodología estándar para áreas con muestra insuficiente. SAE está adoptada por institutos oficiales de estadística para estimaciones a nivel provincial y sectorial, y está respaldada académicamente por Rao &amp; Molina (2015), <em>Small Area Estimation</em>, Wiley Series in Survey Methodology. Esta metodología es académicamente defendible ante el CES y ante acreditadoras internacionales sin necesidad de explicaciones adicionales.</p>
+
+      <p>La técnica combina tres entradas. La <strong>muestra primaria</strong> son las vacantes directas observadas para la carrera. El <strong>proxy sectorial</strong> se construye a partir de la encuesta nacional oficial <strong>INEC ENEMDU</strong> (18 meses procesados, junio 2024 – abril 2026), que aporta los indicadores macro agregados del sector productivo afín donde el graduado típicamente se inserta. El <strong>mapeo a estándares internacionales</strong> de clasificación ocupacional valida académicamente la agrupación entre carrera y sector proxy.</p>
+
+      <p>Para cada carrera con cobertura inferencial el reporte declara, en su vista, el número de vacantes directas observadas, el sector productivo de referencia y el factor de ajuste aplicado. El equipo académico de la UTLVTE audita el procedimiento y pesa la representatividad estadística al tomar decisiones curriculares.</p>
+    </div>
+
+    <div class="wide" style="margin-top:48px;">
+      <div class="chart-card">
+        <h4 style="font-family:var(--font-serif); font-weight:400; font-size:1.1rem; margin-bottom:22px;">Resumen normativo del procedimiento</h4>
+        <div class="tbl-wrap" style="margin:0;">
+          <table class="tbl">
+            <thead>
+              <tr><th style="width:30%;">Elemento</th><th>Detalle</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Rango temporal</strong></td><td>Corpus vigente de demanda activa cargado al firmar el contrato, con actualización continua durante el período del estudio hasta la fecha de corte. UTLVTE accede al dashboard desde día 1 y observa la evolución del dataset en vivo. Frescura es decisión metodológica explícita: una decisión de oferta académica a diez años se sustenta en demanda actual, no en lectura histórica acumulada.</td></tr>
+              <tr><td><strong>Volumen del corpus</strong></td><td>Corpus vigente del mercado laboral ecuatoriano: <span class="pill ok">+10.000 vacantes en los últimos 3 meses</span> · sostiene la masa estadística necesaria para análisis sectorial al momento de la firma del contrato. La mayoría del corpus cuenta con clasificación ocupacional internacional asignada y habilidades extraídas. Volumen alineado con los marcos metodológicos referenciados. El volumen actualizado se reporta en el dashboard institucional y en el reporte PDF al cierre del estudio.</td></tr>
+              <tr><td><strong>Orígenes (5)</strong></td><td>(1) Bolsa propia de empleo de la red JXBS · (2) Agregadores indexados de oportunidades laborales en línea · (3) Fuentes públicas indexadas del sector productivo · (4) Partnerships oficiales con plataformas de empleabilidad · (5) Organizaciones del sector productivo y educativo del Ecuador.</td></tr>
+              <tr><td><strong>Verificabilidad</strong></td><td>Cada vacante incluye enlace a publicación original al momento del reporte; auditable por Vicerrectorado Académico durante el período de revisión.</td></tr>
+              <tr><td><strong>Validez por carrera</strong></td><td>Tres niveles declarados en cada vista: <span class="pill ok">Robusta ≥100</span> &nbsp; <span class="pill warn">Moderada 30–99</span> &nbsp; <span class="pill gray">Inferencial &lt;30 + SAE</span>. Bar metodológico anclado en <strong>Sweet Spot CEDEFOP Skills Panorama</strong>.</td></tr>
+              <tr><td><strong>Triangulación con marcos oficiales</strong></td><td>Alineación CACES vía marcos públicos oficiales: <strong>Encuesta Nacional de Empleo, Desempleo y Subempleo del INEC (ENEMDU)</strong>, 18 períodos mensuales procesados (jun 2024 – abr 2026). Aporta capa de contraste macro sectorial para validar que el universo de vacantes del estudio no presenta sesgo respecto a la estructura ocupacional nacional. ENEMDU también opera como proxy sectorial para SAE en carreras de mercado delgado.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ §5 COBERTURA POR CARRERA ============ -->
+<section id="cobertura">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 05 — Cobertura del mercado laboral</div>
+      <div class="title">
+        <h2>Una base de datos nacional real — con foco en Esmeraldas y la sede de La Concordia.</h2>
+        <p class="lede">El estudio no parte de cero: arranca sobre un corpus nacional ya construido, verificado y clasificado del mercado laboral ecuatoriano. Durante el estudio se ejecuta un levantamiento dirigido al territorio de Esmeraldas y Santo Domingo. Cada lectura declara su nivel de validez estadística (Robusta, Moderada o Cobertura Inferencial por Sector).</p>
+      </div>
+    </div>
+
+    <div class="wide">
+      <!-- Donut summary -->
+      <div class="chart-card">
+        <div class="chart-head">
+          <h4>Dataset nacional vigente · estado actual del corpus operativo</h4>
+          <div class="legend">
+            <span><i style="background:linear-gradient(135deg,#ef4444,#b91c1c);"></i> Vacantes</span>
+            <span><i style="background:linear-gradient(135deg,#f59e0b,#b45309);"></i> Empleadores</span>
+            <span><i style="background:linear-gradient(135deg,#94a3b8,#64748b);"></i> Skills mapeados</span>
+          </div>
+        </div>
+
+        <div class="donut-wrap">
+          <svg width="220" height="220" viewBox="0 0 220 220" aria-label="Donut chart de validez">
+            <circle cx="110" cy="110" r="80" fill="none" stroke="#f1eee8" stroke-width="30" />
+            <circle cx="110" cy="110" r="80" fill="none" stroke="url(#gradR)" stroke-width="30" stroke-dasharray="239.36 502.65" transform="rotate(-90 110 110)" />
+            <circle cx="110" cy="110" r="80" fill="none" stroke="url(#gradM)" stroke-width="30" stroke-dasharray="167.55 502.65" stroke-dashoffset="-239.36" transform="rotate(-90 110 110)" />
+            <circle cx="110" cy="110" r="80" fill="none" stroke="url(#gradI)" stroke-width="30" stroke-dasharray="95.50 502.65" stroke-dashoffset="-406.91" transform="rotate(-90 110 110)" />
+            <defs>
+              <linearGradient id="gradR" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ef4444"/><stop offset="100%" stop-color="#b91c1c"/></linearGradient>
+              <linearGradient id="gradM" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#b45309"/></linearGradient>
+              <linearGradient id="gradI" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#94a3b8"/><stop offset="100%" stop-color="#64748b"/></linearGradient>
+            </defs>
+            <text x="110" y="105" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-size="38" font-weight="400" fill="#0a0a0a">24</text>
+            <text x="110" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="500" fill="#6a6a6a" letter-spacing="2">PROVINCIAS</text>
+          </svg>
+
+          <div class="donut-legend">
+            <div class="row">
+              <i style="background:linear-gradient(135deg,#ef4444,#b91c1c);"></i>
+              <div>
+                <div class="ttl">Vacantes clasificadas</div>
+                <div class="desc">del mercado laboral ecuatoriano · sector público y privado</div>
+              </div>
+              <div class="num">4.124</div>
+            </div>
+            <div class="row">
+              <i style="background:linear-gradient(135deg,#f59e0b,#b45309);"></i>
+              <div>
+                <div class="ttl">Empleadores únicos</div>
+                <div class="desc">identificados y clasificados público / privado / mixto</div>
+              </div>
+              <div class="num">1.638</div>
+            </div>
+            <div class="row">
+              <i style="background:linear-gradient(135deg,#94a3b8,#64748b);"></i>
+              <div>
+                <div class="ttl">Skills mapeados</div>
+                <div class="desc">a estándares internacionales ESCO / CIUO-08</div>
+              </div>
+              <div class="num">11.800</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 21 carreras bar chart -->
+      <div class="chart-card">
+        <div class="chart-head">
+          <h4>Cobertura geográfica nacional · vacantes por ciudad (corpus vigente)</h4>
+          <div class="legend">
+            <span><i style="background:#ef4444;"></i> Polos nacionales</span>
+            <span><i style="background:#f59e0b;"></i> Territorio UTLVTE</span>
+            <span><i style="background:#94a3b8;"></i> Levantamiento dirigido durante el estudio</span>
+          </div>
+        </div>
+
+        <div class="bars">
+          <div class="facu-head">Polos nacionales · base instalada del corpus</div>
+          <div class="bar-row"><div class="lbl">Quito (Pichincha)</div><div class="track"><div class="fill r" style="width:100%;"></div></div><div class="val">1.470</div></div>
+          <div class="bar-row"><div class="lbl">Guayaquil (Guayas)</div><div class="track"><div class="fill r" style="width:53%;"></div></div><div class="val">784</div></div>
+          <div class="bar-row"><div class="lbl">Cuenca (Azuay)</div><div class="track"><div class="fill r" style="width:18.5%;"></div></div><div class="val">272</div></div>
+
+          <div class="facu-head">Territorio UTLVTE · zona de influencia</div>
+          <div class="bar-row"><div class="lbl">Santo Domingo / La Concordia</div><div class="track"><div class="fill m" style="width:4.8%;"></div></div><div class="val">71</div></div>
+          <div class="bar-row"><div class="lbl">Esmeraldas</div><div class="track"><div class="fill i" style="width:1.2%;"></div></div><div class="val">10</div></div>
+
+          <div class="facu-head">Otras provincias representadas</div>
+          <div class="bar-row"><div class="lbl">Orellana · Sucumbíos · El Oro · Manabí · Tungurahua · Imbabura · …</div><div class="track"><div class="fill r" style="width:30%;"></div></div><div class="val">+18 prov.</div></div>
+        </div>
+
+        <div class="notas" style="background: var(--brand-soft); border-color: var(--brand-line);">
+          <strong>Lectura honesta.</strong> El corpus nacional es robusto en los polos económicos del país (Quito, Guayaquil, Cuenca). El territorio de Esmeraldas es estructuralmente delgado en las plataformas digitales — por eso el estudio ejecuta un <strong>levantamiento dirigido a Esmeraldas y Santo Domingo</strong> (scraping focalizado + encuestas a empleadores locales + concursos del sector público) y triangula con proxy sectorial <strong>INEC ENEMDU</strong>. La limitación se declara en cada vista; no se infla el dato.
+        </div>
+
+        <div class="notas">
+          <strong>Notas.</strong> Conteo de vacantes por ciudad al momento de redactar esta propuesta (corpus vigente nacional, 4.124 vacantes / 1.638 empleadores). Las cifras territoriales de Esmeraldas se amplían durante el estudio mediante levantamiento dirigido. Validez declarada por área: <span class="pill ok">Robusta ≥100</span> &nbsp; <span class="pill warn">Moderada 30–99</span> &nbsp; <span class="pill gray">Inferencial &lt;30 + SAE</span>.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ §6 ENTREGABLES ============ -->
+<section id="entregables">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 06 — Alcance y entregables</div>
+      <div class="title">
+        <h2>Dashboard institucional y reporte PDF descargable.</h2>
+        <p class="lede">El estudio se entrega en dos formatos complementarios diseñados para servir tanto al equipo académico de la UTLVTE en su trabajo continuo como al Vicerrectorado y a las acreditadoras en momentos de presentación formal.</p>
+      </div>
+    </div>
+
+    <!-- 2 formatos -->
+    <div class="wide">
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:24px; margin-bottom: 48px;" class="two-out">
+        <div class="chart-card" style="margin:0;">
+          <div class="mono" style="color:var(--brand); font-size:11px; letter-spacing:0.18em; text-transform:uppercase; margin-bottom:10px;">Formato 01</div>
+          <h3 class="serif" style="font-family:var(--font-serif); font-weight:400; font-size:1.4rem; margin-bottom:14px; letter-spacing:-0.015em;">Dashboard institucional navegable</h3>
+          <p style="font-size:14px; color:var(--ink-600); margin:0; line-height:1.6;">Alojado bajo un subdominio dedicado de JXBS, con visualizaciones interactivas, filtros por carrera, ciudad y sector, y drill-down hasta el nivel de vacante individual. <strong>UTLVTE recibe acceso al dashboard desde el día uno del contrato</strong> con el corpus vigente ya cargado, y observa el crecimiento del dataset en vivo durante todo el período del estudio. Acceso credencializado para el equipo académico de la UTLVTE. Cada vacante mantiene su enlace a la publicación original.</p>
+        </div>
+        <div class="chart-card" style="margin:0;">
+          <div class="mono" style="color:var(--brand); font-size:11px; letter-spacing:0.18em; text-transform:uppercase; margin-bottom:10px;">Formato 02</div>
+          <h3 class="serif" style="font-family:var(--font-serif); font-weight:400; font-size:1.4rem; margin-bottom:14px; letter-spacing:-0.015em;">Reporte PDF descargable</h3>
+          <p style="font-size:14px; color:var(--ink-600); margin:0; line-height:1.6;">Narrativa, gráficos, tablas y recomendaciones por carrera. Documento autosuficiente para presentar como evidencia ante el CES, el Vicerrectorado y acreditadoras internacionales. Incluye la lectura agregada por facultad y por área de conocimiento, además del desglose carrera por carrera.</p>
+        </div>
+      </div>
+      <style>@media (max-width: 800px) { .two-out { grid-template-columns: 1fr !important; } }</style>
+
+      <!-- Dashboard mockup -->
+      <div class="dash-mock">
+        <div class="dash-mock-head">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="url">utlvte.jxbs.ai · Dashboard · Estudio de Pertinencia 2026</div>
+        </div>
+        <div class="dash-mock-body">
+          <aside class="dash-mock-sidebar">
+            <div class="sec-block">
+              <h6>Filtros</h6>
+              <div class="filt active"><i></i> Finanzas</div>
+              <div class="filt"><i></i> Adm. Empresas</div>
+              <div class="filt"><i></i> Economía</div>
+              <div class="filt"><i></i> Contabilidad</div>
+            </div>
+            <div class="sec-block">
+              <h6>Ciudad</h6>
+              <div class="filt"><i></i> Quito</div>
+              <div class="filt"><i></i> Guayaquil</div>
+              <div class="filt"><i></i> Esmeraldas</div>
+              <div class="filt"><i></i> Nacional</div>
+            </div>
+            <div class="sec-block">
+              <h6>Sector</h6>
+              <div class="filt"><i></i> Público</div>
+              <div class="filt"><i></i> Privado</div>
+              <div class="filt"><i></i> Mixto</div>
+            </div>
+          </aside>
+          <div class="dash-mock-main">
+            <div class="dash-kpi">
+              <div class="lbl">Vacantes activas</div>
+              <div class="val">225</div>
+            </div>
+            <div class="dash-kpi">
+              <div class="lbl">Validez</div>
+              <div class="val" style="color:var(--brand);">Robusta</div>
+            </div>
+            <div class="dash-chart">
+              <div class="lbl">Top 10 habilidades técnicas demandadas</div>
+              <div class="mini-bars" style="height:90px;">
+                <div class="mb" style="height:96%;"></div>
+                <div class="mb" style="height:88%; opacity:0.92;"></div>
+                <div class="mb" style="height:74%; opacity:0.85;"></div>
+                <div class="mb" style="height:68%; opacity:0.8;"></div>
+                <div class="mb" style="height:60%; opacity:0.75;"></div>
+                <div class="mb" style="height:55%; opacity:0.7;"></div>
+                <div class="mb" style="height:48%; opacity:0.65;"></div>
+                <div class="mb" style="height:42%; opacity:0.6;"></div>
+                <div class="mb" style="height:38%; opacity:0.55;"></div>
+                <div class="mb" style="height:30%; opacity:0.5;"></div>
+              </div>
+            </div>
+            <div class="dash-chart" style="grid-column: span 2;">
+              <div class="lbl">Distribución sector público / privado / mixto · evolución del trimestre</div>
+              <svg viewBox="0 0 400 80" width="100%" height="80" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ef4444" stop-opacity="0.35"/><stop offset="100%" stop-color="#ef4444" stop-opacity="0"/></linearGradient>
+                </defs>
+                <path d="M0,60 L40,55 L80,52 L120,42 L160,38 L200,32 L240,28 L280,22 L320,18 L360,12 L400,8 L400,80 L0,80 Z" fill="url(#areaGrad)"/>
+                <path d="M0,60 L40,55 L80,52 L120,42 L160,38 L200,32 L240,28 L280,22 L320,18 L360,12 L400,8" fill="none" stroke="#ef4444" stroke-width="1.5"/>
+                <path d="M0,68 L40,66 L80,62 L120,58 L160,52 L200,48 L240,46 L280,40 L320,38 L360,34 L400,30" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="notas">
+        <strong>Vista referencial</strong> del dashboard institucional con filtro aplicado por carrera, ciudad y sector. La versión final entregada incluye, por carrera, las habilidades técnicas Top, las competencias blandas mapeadas al diccionario JXBS estandarizado de 30 competencias, los empleadores activos (<strong>Top 10 empleadores por área incluido en la propuesta integral, ver §09</strong>), la distribución geográfica por cabecera provincial, la evolución temporal del dataset y el badge de validez declarado en cada vista.
+      </div>
+    </div>
+
+    <!-- Desagregación + Metodología prose -->
+    <div class="text justify" style="margin-top:64px;">
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.5rem; letter-spacing:-0.015em; margin-bottom:14px;">Cuatro dimensiones cruzables</h3>
+      <p>El estudio cruza la información por las cuatro dimensiones que más demandan los procesos de definición de oferta académica y de acreditación. Cada una tiene una función específica en el análisis curricular.</p>
+      <ul class="dash">
+        <li><strong>Carrera</strong> — las áreas de la oferta de grado y las 10 nuevas carreras, con clasificación de validez declarada por carrera.</li>
+        <li><strong>Área de conocimiento / Facultad</strong> — agregación por las facultades UTLVTE involucradas (Salud · Económicas y Empresariales · Ingeniería y Arquitectura · Jurídicas y Políticas · Educación y Sociohumanística) para análisis comparativo intra-facultad.</li>
+        <li><strong>Geografía</strong> — las vacantes con ciudad declarada se desagregan a nivel de cabecera provincial; las sin restricción geográfica se clasifican como alcance nacional.</li>
+        <li><strong>Sector productivo</strong> — clasificación pública / privada / mixta por empleador, lo que permite separar canales de inserción.</li>
+      </ul>
+
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.5rem; letter-spacing:-0.015em; margin-top:40px; margin-bottom:14px;">Frecuencia y mecánica de actualización</h3>
+      <p>El detalle de la mecánica de actualización del corpus durante el período del estudio está descrito en §04 (Metodología). El refresh continuo del dataset más allá de la fecha de corte del estudio no está incluido en este contrato puntual; queda como característica opcional del ecosistema completo descrito en §12, con la excepción de la cláusula de refresh gratuito post-publicación (opcional, ver §09).</p>
+
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.5rem; letter-spacing:-0.015em; margin-top:40px; margin-bottom:14px;">Procesamiento de la información en cuatro etapas</h3>
+
+      <p>La metodología se desglosa en cuatro etapas secuenciales. La <strong>primera</strong> es la ingesta sistemática de vacantes desde las cinco fuentes declaradas hacia el dataset propio de JXBS durante el período de observación activa. Diversificar fuentes reduce el sesgo de cobertura de cualquier plataforma individual.</p>
+
+      <p>La <strong>segunda</strong> es la extracción y clasificación semántica de competencias mediante motor de IA propietario de JXBS sobre la descripción de cada vacante. Las habilidades técnicas se separan de las blandas. Las blandas se mapean al <strong>diccionario JXBS estandarizado de 30 competencias</strong> — vocabulario único para todas las habilidades blandas extraídas del mercado, asegura comparabilidad estadística entre carreras y entre períodos — con descriptores conductuales observables vinculados a cada una.</p>
+
+      <p>La <strong>tercera</strong> es el mapeo a estándares internacionales de clasificación ocupacional para validar la comparabilidad de los hallazgos ante procesos de acreditación nacional e internacional. Esta etapa hace que las habilidades extraídas sean lingüísticamente equivalentes entre sí y entre carreras, requisito básico para todo análisis comparativo posterior.</p>
+
+      <p>La <strong>cuarta</strong> es el análisis estadístico bajo el bar metodológico <strong>Sweet Spot CEDEFOP-grade</strong>, con clasificación de validez declarada por carrera y aplicación de <strong>Small Area Estimation</strong> (Rao &amp; Molina, 2015) con proxy sectorial <strong>INEC ENEMDU</strong> cuando la muestra directa es insuficiente. Esta etapa entrega el respaldo académico defendible ante el CES y ante acreditadoras internacionales.</p>
+
+      <p>Cada vacante del reporte es verificable mediante el enlace a su publicación original al momento de la elaboración del estudio. <strong>UTLVTE accede al dashboard desde el día uno del contrato</strong>, lo que le permite al equipo académico de la UTLVTE auditar el procedimiento — desde los agregados estadísticos hasta el registro individual — durante todo el período del estudio, no solo al cierre.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ §7 DEMO ============ -->
+<section id="demo">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 07 — Demostración previa a la decisión</div>
+      <div class="title">
+        <h2>UTLVTE elige una carrera. JXBS muestra el entregable real en vivo.</h2>
+        <p class="lede">Su carta solicita expresamente <em>"demostración o muestra de datos idealmente con reportes de carreras afines a las nuestras"</em>. La modalidad de la sesión queda a elección de UTLVTE.</p>
+      </div>
+    </div>
+
+    <div class="text justify">
+      <p>JXBS ofrece una <strong>demostración en vivo del entregable real</strong>, en modalidad presencial en Esmeraldas o virtual a elección de UTLVTE. En la sesión, JXBS muestra en tiempo real el dashboard y el reporte de una carrera elegida por UTLVTE entre las áreas del estudio, con navegación de filtros, drill-down por ciudad y sector, <strong>badge de validez declarado por carrera</strong> y revisión de la metodología de extracción y triangulación. Lo que UTLVTE ve en la sesión: las habilidades técnicas Top demandadas, las competencias blandas mapeadas al diccionario JXBS estandarizado de 30 competencias, el panorama de empleadores activos, la distribución geográfica y sectorial, el badge de validez declarado y la lectura agregada por facultad.</p>
+
+      <p>Posterior a la sesión, UTLVTE recibe <strong>acceso temporal al dashboard</strong> restringido a la carrera demostrada para auditoría interna del equipo académico de la UTLVTE durante un período acotado. Este acceso de evaluación es <strong>independiente del acceso completo desde el día uno</strong> que se activa al firmar el contrato; aquí se cierra automáticamente al término del período de auditoría sin necesidad de gestión adicional.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ §8 BENCHMARK ============ -->
+<section id="benchmark">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 08 — Benchmark</div>
+      <div class="title">
+        <h2>JXBS vs. las dos alternativas del mercado.</h2>
+        <p class="lede">Las plataformas internacionales aportan el macro global. Las consultoras tradicionales aportan el manual local con tiempos extensos. JXBS aporta data ecuatoriana específica con tiempos cortos y opción de continuidad.</p>
+      </div>
+    </div>
+
+    <div class="wide">
+      <div class="tbl-wrap">
+        <table class="bench-tbl">
+          <thead>
+            <tr>
+              <th>Dimensión</th>
+              <th>Plataformas internacionales</th>
+              <th>Consultora tradicional EC</th>
+              <th class="us">JXBS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="dim-name">Cobertura especializada</td>
+              <td>Datos macro alejados de la realidad nacional</td>
+              <td>Ecuador, manual, tiempos altos</td>
+              <td class="us">Ecuador 24 provincias · sector público y privado · triangulación INEC ENEMDU</td>
+            </tr>
+            <tr>
+              <td class="dim-name">Marca blanca / SSO institucional</td>
+              <td>—</td>
+              <td>—</td>
+              <td class="us">Sí (en ecosistema completo)</td>
+            </tr>
+            <tr>
+              <td class="dim-name">Tiempo de entrega</td>
+              <td>No comercializan reportes one-off</td>
+              <td>8–16 semanas</td>
+              <td class="us">120 días · acceso al dashboard desde día 1</td>
+            </tr>
+            <tr>
+              <td class="dim-name">Idoneidad para CES y CACES</td>
+              <td>Limitada — visión global, sin contexto país</td>
+              <td>Sí, con tiempos extensos</td>
+              <td class="us">Sweet Spot CEDEFOP-grade · diseñada para el regulador ecuatoriano y acreditadoras internacionales</td>
+            </tr>
+            <tr>
+              <td class="dim-name">Respaldo metodológico</td>
+              <td>Macro global, sin contexto país</td>
+              <td>Variable según consultora</td>
+              <td class="us">Sweet Spot CEDEFOP · SAE Rao &amp; Molina 2015 · proxy INEC ENEMDU · validez declarada por carrera</td>
+            </tr>
+            <tr>
+              <td class="dim-name">Continuidad post-entrega</td>
+              <td>Suscripción anual obligatoria</td>
+              <td>Cero — el estudio envejece</td>
+              <td class="us">Opcional — ecosistema con crédito acreditable + refresh opcional post-publicación</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ §9 TIERS ============ -->
+<section id="tiers">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 09 — Inversión</div>
+      <div class="title">
+        <h2>Una inversión clara para un estudio de calidad superior.</h2>
+        <p class="lede">Inversión única de <strong>USD 51.000 + IVA</strong> por el estudio completo: inteligencia de mercado laboral con data nacional real, la evaluación de pertinencia de la oferta vigente y el diseño de las 10 nuevas carreras conforme al CES. Todo incluido, sin costos ocultos.</p>
+      </div>
+    </div>
+
+    <div class="wide">
+      <div class="tiers" style="grid-template-columns: 1fr;">
+        <div class="tier-card featured">
+          <div class="tier-name">Propuesta integral · estudio completo</div>
+          <div class="tier-price"><span class="cur">USD</span>51.000 <span class="cur" style="font-size:0.9rem; color:var(--ink-500);">+ IVA</span></div>
+          <div class="tier-plazo"><strong>Acceso al dashboard desde día 1 · 4 entregables · 120 días</strong></div>
+          <p class="tier-tag">Estudio de pertinencia + diseño de 10 nuevas carreras de grado, todo incluido. Inteligencia de mercado laboral (JXBS) + diseño curricular conforme al CES (equipo académico).</p>
+          <ul class="tier-feats">
+            <li class="base"><strong>Componente 1 — Estudio de mercado laboral</strong>: demanda real por sector/ocupación, brechas de talento, áreas emergentes, territorial (Esmeraldas) + nacional</li>
+            <li class="base"><strong>Componente 2 — Evaluación de pertinencia</strong> de la oferta de grado actual, con recomendaciones por carrera (mantener / actualizar / eliminar)</li>
+            <li class="base"><strong>Componente 3 — Diseño de 10 nuevas carreras</strong> de grado conforme a los formatos oficiales del CES (mallas, perfiles, resultados de aprendizaje, titulación) + identificación de recursos de implementación (infraestructura, talento humano, equipamiento) por carrera</li>
+            <li class="base">Bar metodológico Sweet Spot CEDEFOP-grade · validez declarada · triangulación INEC ENEMDU</li>
+            <li class="base">Levantamiento primario (encuestas, entrevistas y grupos focales a empleadores, egresados, docentes y estudiantes de 3ro de bachillerato) + levantamiento dirigido a Esmeraldas</li>
+            <li class="base">Dashboard navegable + reporte PDF + anexos (bases de datos, cuadros) · informe final en físico y digital, con archivos fuente editables (Word / Excel) + PDF</li>
+            <li class="base">Documentos justificativos listos para aprobación ante el CES · transferencia metodológica al equipo de la UTLVTE</li>
+            <li class="base">Presentación presencial en Esmeraldas ante el Rectorado y el Consejo Superior Universitario</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- value recap -->
+      <div class="chart-card" style="margin-top:48px;">
+        <h4 style="font-family:var(--font-serif); font-weight:400; font-size:1.2rem; margin-bottom:24px;">Qué incluye la inversión</h4>
+
+        <div class="tbl-wrap">
+          <table class="tbl">
+            <tbody>
+              <tr><td style="width:34%;"><strong>Evidencia de mercado laboral</strong></td><td>Base de datos nacional viva: 4.124 vacantes, 1.638 empleadores, mapeados a ESCO / CIUO-08 y triangulados con INEC ENEMDU</td></tr>
+              <tr><td><strong>Validez estadística</strong></td><td>Declarada por área (Robusta / Moderada / Inferencial), bar metodológico CEDEFOP-grade · defendible ante el CES</td></tr>
+              <tr><td><strong>Dashboard institucional</strong></td><td>Navegable, credencializado, con acceso desde el día 1 y evolución del dataset en vivo</td></tr>
+              <tr><td><strong>Diseño de 10 carreras</strong></td><td>Mallas, perfiles, resultados de aprendizaje y titulación en formatos oficiales del CES, por equipo académico especializado</td></tr>
+              <tr><td><strong>Levantamiento territorial</strong></td><td>Encuestas y entrevistas a empleadores, egresados y estudiantes + scraping dirigido a Esmeraldas y La Concordia</td></tr>
+              <tr><td><strong>Continuidad opcional</strong></td><td>Posibilidad de convertir el estudio en inteligencia viva todo el año (ecosistema, §12)</td></tr>
+              <tr class="price-row">
+                <td>Inversión total</td>
+                <td><strong>USD 51.000 + IVA</strong> · 120 días · pago 30% anticipo / 70% contra entregables</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ §10 CONDICIONES ============ -->
+<section id="condiciones">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 10 — Condiciones comerciales</div>
+      <div class="title">
+        <h2>Inversión USD 51.000 · pago contra entregables · crédito al ecosistema.</h2>
+      </div>
+    </div>
+
+    <div class="wide">
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <tbody>
+            <tr><td style="width:32%;"><strong>Inversión total</strong></td><td><span class="pill ok">USD 51.000 + IVA</span> &nbsp; por el estudio completo (3 componentes, 4 entregables)</td></tr>
+            <tr><td><strong>Forma de pago</strong></td><td>30 % de anticipo a la firma · 70 % contra entrega y aprobación de los 4 productos (planillas)</td></tr>
+            <tr><td><strong>Plazo de ejecución</strong></td><td>120 días calendario · 4 entregables (plan · estudio de mercado + pertinencia · diseño de 10 carreras · informe final)</td></tr>
+            <tr><td><strong>Crédito para fase posterior</strong></td><td><span class="pill warn">El valor del estudio es acreditable</span> contra el primer año del ecosistema completo si la UTLVTE contrata dentro de 60 días post-entrega (ver §12)</td></tr>
+            <tr><td><strong>Impuestos</strong></td><td>Valores en USD, antes de IVA</td></tr>
+            <tr><td><strong>Validez</strong></td><td>30 días naturales desde la fecha de emisión</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ §11 CRONOGRAMA ============ -->
+<section id="cronograma">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 11 — Cronograma</div>
+      <div class="title">
+        <h2>120 días · cuatro entregables.</h2>
+        <p class="lede">Acceso al dashboard desde día 1 con el corpus vigente ya cargado; durante el estudio el dataset se actualiza en vivo y se ejecuta el levantamiento dirigido a Esmeraldas. Cada producto se entrega, revisa y aprueba antes de avanzar al siguiente.</p>
+      </div>
+    </div>
+
+    <div class="wide">
+      <div class="chart-card">
+        <div class="timeline">
+          <div class="timeline-track"></div>
+          <div class="timeline-steps">
+            <div class="tl-step done"><span class="tl-week">Día 0</span><div class="tl-label">Firma + anticipo + acceso al dashboard con corpus vigente cargado</div></div>
+            <div class="tl-step"><span class="tl-week">Día 15</span><div class="tl-label">Producto 1 · Plan de trabajo técnico-metodológico · kickoff</div></div>
+            <div class="tl-step"><span class="tl-week">Día 45</span><div class="tl-label">Producto 2 · Estudio de mercado laboral + evaluación de pertinencia</div></div>
+            <div class="tl-step"><span class="tl-week">Día 90</span><div class="tl-label">Producto 3 · Diseño de las 10 nuevas carreras (formatos CES)</div></div>
+            <div class="tl-step"><span class="tl-week">Día 120</span><div class="tl-label">Producto 4 · Informe final + socialización + presentación en Esmeraldas</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ECO DIVIDER ============ -->
+<div class="eco-divider">
+  <p class="eyebrow">Hasta aquí va el estudio puntual</p>
+  <h3>Lo que sigue es opcional. La conversación del ecosistema completo, sin compromiso.</h3>
+  <p>Es la diferencia entre tener la información cuando se contrata el estudio, y tenerla viva todos los días del año. La incluimos para que UTLVTE la conozca; la decisión queda para después.</p>
+  <span class="eco-rule"></span>
+</div>
+
+<!-- ============ §12 ECOSISTEMA ============ -->
+<section id="ecosistema" style="border-top:none;">
+  <div class="shell">
+    <div class="section-head">
+      <div class="num">§ 12 — Una observación final, sin compromiso</div>
+      <div class="title">
+        <h2>Snapshot puntual vs. inteligencia continua.</h2>
+        <p class="lede">El estudio entrega un snapshot atomizado del mercado al cierre del período. Suficiente para sustentar el estudio de pertinencia. El ecosistema completo convierte ese snapshot en un mapa vivo del mercado.</p>
+      </div>
+    </div>
+
+    <div class="text justify">
+      <p style="font-family:var(--font-serif); font-size:1.25rem; line-height:1.5; color:var(--ink-700);">La demanda del mercado laboral muta cada trimestre. En mayo se demanda IA aplicada. En agosto una nueva herramienta desplaza a la anterior. En noviembre la banca pública abre nuevas vacantes en compliance regulatorio. <span style="color:var(--brand);">Un snapshot es preciso el día de su entrega; un mapa vivo lo es todos los días del año.</span></p>
+
+      <p>El ecosistema completo de JXBS convierte el estudio puntual en <strong>inteligencia continua de empleabilidad institucional</strong>. Opera como un loop cerrado de cuatro etapas que se retroalimentan: lo que se aprende en una etapa alimenta a la siguiente, y la última cierra el ciclo de vuelta a la primera.</p>
+    </div>
+
+    <!-- 4 etapas loop -->
+    <div class="wide" style="margin-top:48px;">
+      <div class="loop">
+        <div class="loop-stage">
+          <div class="loop-num">Etapa 1</div>
+          <h4>Learn</h4>
+          <p>El estudiante aprende a conseguir empleo formal vía curso "El Arte de Conseguir Empleo" + recursos del ecosistema. Cimiento del loop.</p>
+        </div>
+        <div class="loop-stage">
+          <div class="loop-num">Etapa 2</div>
+          <h4>Practice</h4>
+          <p>Aplica con simuladores IA: CV internacional, DISC, entrevistas con avatares, caso práctico y negociación salarial. Cada interacción construye el <strong>Superperfil</strong>.</p>
+        </div>
+        <div class="loop-stage">
+          <div class="loop-num">Etapa 3</div>
+          <h4>Match</h4>
+          <p>La empresa procesa el Superperfil para matching preciso con búsqueda en lenguaje natural. La universidad opera su bolsa de empleo marca blanca conectada a la red de empleadores activos del ecosistema JXBS.</p>
+        </div>
+        <div class="loop-stage">
+          <div class="loop-num">Etapa 4</div>
+          <h4>Intelligence</h4>
+          <p>Dashboard institucional con seguimiento longitudinal, brechas en tiempo real, alerta temprana y evidencia auditable para CACES, QS y THE. Cierra el loop.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 frentes -->
+    <div class="text" style="margin-top:64px;">
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.4rem; margin-bottom:14px;">Cinco frentes simultáneos del ecosistema completo</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <tbody>
+            <tr><td style="width:30%;"><strong>Pertinencia curricular</strong></td><td>Brechas skill-mercado actualizadas mensualmente por carrera · alerta temprana de competencias emergentes</td></tr>
+            <tr><td><strong>Seguimiento a graduados</strong></td><td>Tracking longitudinal cohorte por cohorte sin encuesta anual: el graduado actualiza su data al postular a vacantes</td></tr>
+            <tr><td><strong>Educación continua</strong></td><td>Recomendación automatizada de cursos al graduado cuando el sistema detecta una brecha, con margen para UTLVTE</td></tr>
+            <tr><td><strong>Vinculación con empresas</strong></td><td>Red de empleadores que demandan perfiles UTLVTE con métricas de uso y conversión</td></tr>
+            <tr><td><strong>Acreditación + rankings</strong></td><td>Cobertura de los principales indicadores MEEUEP 2023 CACES · QS Employer Reputation · métricas para THE</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- CACES indicadores -->
+    <div class="wide" style="margin-top:48px;">
+      <div class="chart-card">
+        <div class="chart-head">
+          <h4>Indicadores CACES MEEUEP 2023 + rankings internacionales cubiertos</h4>
+          <div class="legend">
+            <span><i style="background:var(--ok);"></i> Completa</span>
+            <span><i style="background:var(--warn);"></i> Parcial</span>
+            <span><i style="background:var(--ink-400);"></i> Aporte</span>
+          </div>
+        </div>
+
+        <div class="tbl-wrap">
+          <table class="tbl">
+            <thead>
+              <tr><th>Indicador</th><th style="width:120px;">Cobertura</th><th>Aporte del ecosistema continuo</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>CACES Ind. 23</strong> — Seguimiento a Graduados</td><td><span class="pill ok">Completa</span></td><td>Tracking longitudinal cohorte por cohorte sin encuesta anual</td></tr>
+              <tr><td><strong>CACES Ind. 11</strong> — Educación Continua</td><td><span class="pill ok">Completa</span></td><td>Recomendación de cursos por brecha detectada al postular</td></tr>
+              <tr><td><strong>CACES Ind. 14</strong> — Vinculación con la Sociedad</td><td><span class="pill ok">Completa</span></td><td>Red de empleadores que contratan perfiles UTLVTE</td></tr>
+              <tr><td><strong>CACES Ind. 18</strong> — Pertinencia Académica</td><td><span class="pill warn">Parcial</span></td><td>Comparación demanda mercado vs. perfil de egreso continua</td></tr>
+              <tr><td><strong>CACES</strong> — Vinculación con sector productivo</td><td><span class="pill ok">Completa</span></td><td>Empleadores conectados con clasificación pública / privada / mixta</td></tr>
+              <tr><td><strong>CACES</strong> — Pertinencia Social</td><td><span class="pill ok">Completa</span></td><td>Evidencia objetiva de alineación malla-mercado</td></tr>
+              <tr><td><strong>CACES</strong> — Internacionalización</td><td><span class="pill warn">Parcial</span></td><td>Vacantes ecuatorianas con perfil internacional + idiomas demandados</td></tr>
+              <tr><td><strong>QS Graduate Employability</strong></td><td><span class="pill gray">Aporte</span></td><td>Employer Reputation — 20 % del peso del ranking QS LATAM</td></tr>
+              <tr><td><strong>THE Industry Income + Learning</strong></td><td><span class="pill gray">Aporte</span></td><td>Salarios reales por sector y carrera + demanda de skills versus oferta formativa</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 12.3 ecosystem pricing -->
+    <div class="text" style="margin-top:64px;">
+      <h3 style="font-family:var(--font-serif); font-weight:400; font-size:1.4rem; margin-bottom:14px;">Pricing del ecosistema completo</h3>
+      <p>Modelo anual por número total de alumnos de la institución (pregrado + posgrado activos).</p>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:50%;">Rango de alumnos</th><th>Costo anual por alumno</th></tr>
+          </thead>
+          <tbody>
+            <tr style="background: var(--brand-soft);"><td><strong>Hasta 8.000</strong> <span class="mono" style="color:var(--brand); font-size:11px; letter-spacing:0.1em;">UTLVTE</span></td><td><strong>USD 2.20</strong></td></tr>
+            <tr><td>8.001 – 18.000</td><td>USD 2.00</td></tr>
+            <tr><td>18.001 en adelante</td><td>A negociar con representante de ventas</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout" style="margin-top:24px;">
+        <p>Para la UTLVTE, el ecosistema completo se cotiza por su número total de alumnos activos <span class="mono" style="color:var(--ink-500); font-size:12px;">[confirmar matrícula]</span>: a USD 2.20 por alumno/año cubre el ecosistema completo, sin contratos adicionales. Convierte el estudio puntual en inteligencia viva todos los días del año.</p>
+      </div>
+
+      <p style="margin-top:24px;"><strong>Crédito al pasar del estudio al ecosistema:</strong> si la UTLVTE contrata el ecosistema completo dentro de los 60 días naturales posteriores a la entrega final, el <strong>valor del estudio se acredita</strong> contra el primer pago anual. La Universidad valida el estudio antes de decidir, sin pagar dos veces por el mismo trabajo.</p>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section id="decision" style="border-top:none; padding-top: 32px;">
+  <div class="shell">
+    <div class="cta-block">
+      <p class="eyebrow" style="justify-content:center;">Siguiente paso</p>
+      <h3 style="margin-top:16px;">Conversemos una propuesta mejor para la UTLVTE.</h3>
+      <p>Un estudio de pertinencia superior, sustentado en data real, con el diseño de las 10 nuevas carreras conforme al CES. Coordinamos una sesión de demostración en vivo con la carrera o área que el Rectorado elija.</p>
+      <div class="cta-row">
+        <a href="mailto:felipe@jxbs.ai?subject=UTLVTE · Propuesta estudio de pertinencia + 10 carreras" class="btn primary">Agendar una conversación</a>
+        <a href="#tiers" class="btn ghost">Ver la inversión</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h5>JXBS Ecosistema de Empleabilidad</h5>
+      <p style="color:var(--ink-600);">El ecosistema de empleabilidad para Latinoamérica. Tres países, +600 empresas reclutando, +20 universidades aliadas y +77.000 perfiles evaluados.</p>
+      <p class="mono" style="margin-top:14px; color:var(--ink-500);">Propuesta · junio 2026 · 30 días de validez</p>
+    </div>
+    <div>
+      <h5>Contacto</h5>
+      <p><strong style="color:var(--ink-900);">Felipe Coello</strong><br/>felipe@jxbs.ai<br/>JXBS · JXBS S.A.S. (Ecuador)</p>
+    </div>
+    <div>
+      <h5>Para</h5>
+      <p><strong style="color:var(--ink-900);">Dr. Girard Vernaza, PhD</strong> · Rector<br/><strong style="color:var(--ink-900);">Ing. Elizabeth Canchingre, PhD</strong> · Vicerrectora Académica<br/>UTLVTE · Esmeraldas</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div>© 2026 JXBS · Valores en USD, antes de IVA</div>
+    <div>Estudio de pertinencia + diseño de 10 carreras · UTLVTE</div>
+  </div>
+</footer>
+
+<!-- Sidenav active state on scroll -->
+<script>
+(function(){
+  var links = document.querySelectorAll('.sidenav a');
+  if (!links.length) return;
+  var sections = Array.from(links).map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return { el: document.getElementById(id), link: a };
+  }).filter(function(s){ return s.el; });
+  function onScroll(){
+    var top = window.scrollY + 140;
+    var current = sections[0];
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i].el.offsetTop <= top) current = sections[i];
+    }
+    links.forEach(function(l){ l.classList.remove('active'); });
+    if (current) current.link.classList.add('active');
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>
+
+</body>
+</html>
